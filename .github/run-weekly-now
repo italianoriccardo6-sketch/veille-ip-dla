@@ -1,2 +1,2 @@
-triggered_at=2026-11-19T23:30:00+01:00
-reason=retry-after-deterministic-news-reference-fix
+reason=verify-current-week-recovery
+fix=32de205bea77c70852e3940ee152371f20ca67c5
