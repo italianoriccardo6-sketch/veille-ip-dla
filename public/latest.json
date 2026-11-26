@@ -1,266 +1,350 @@
 {
-  "week": "Du 16 novembre au 22 novembre 2026",
-  "edition_date": "2026-11-23",
-  "editorial_note": "Cette édition réunit une jurisprudence et quatre actualités publiées au cours de la semaine du 16 novembre au 22 novembre 2026. Les cinq sujets ont été retenus après vérification de leur source primaire et représentent 4 catégories éditoriales distinctes. Aucun des sujets retenus ne provient des alertes de Juliette.",
+  "week": "Du 23 novembre au 26 novembre 2026",
+  "edition_date": "2026-11-27",
+  "editorial_note": "Cette édition réunit une jurisprudence et quatre actualités publiées au cours de la semaine du 23 novembre au 26 novembre 2026. Les cinq sujets ont été retenus après vérification de leur source primaire et représentent 5 catégories éditoriales distinctes. Aucun des sujets retenus ne provient des alertes de Juliette.",
   "source_coverage": [
     {
       "source_name": "EUIPO",
       "domain": "euipo.europa.eu",
       "searched": true,
       "candidate_count": 3,
-      "search_note": "La source EUIPO a été analysée pour la période strictement comprise entre le 2026-11-16 et le 2026-11-22 inclus. Trois contenus substantiels relatifs aux marques, à la lutte contre la contrefaçon et aux technologies de sécurisation des produits ont été retenus. Les dates indiquées sont celles affichées sur les pages EUIPO consultées."
+      "search_note": "La source EUIPO a été analysée pour la période strictement comprise entre le 2026-11-23 et le 2026-11-26 inclus. Trois contenus du guide technologique anti-contrefaçon et anti-piratage ont été repérés durant cette période. Ils concernent principalement la protection et l’authentification des produits et contenus protégés par des droits de propriété intellectuelle, avec un lien direct aux enjeux de marques et de dessins et modèles. Aucun contenu antérieur n’a été utilisé."
     },
     {
       "source_name": "OMPI",
       "domain": "wipo.int",
       "searched": true,
-      "candidate_count": 1,
-      "search_note": "La source OMPI a été analysée pour la période strictement comprise entre le 2026-11-16 et le 2026-11-22 inclus. Un seul contenu substantiel correspondant aux thèmes international, brevets et marques a été identifié avec une date vérifiable dans cet intervalle. Les contenus antérieurs ou dont la date n'était pas vérifiable ont été exclus."
+      "candidate_count": 3,
+      "search_note": "La source OMPI a été analysée en limitant strictement la sélection aux contenus publiés du 23 au 26 novembre 2026 inclus. Trois contenus substantiels et directement pertinents pour les thèmes international, brevets et marques ont été retenus. Aucun contenu antérieur n'a été utilisé."
     },
     {
       "source_name": "CJUE",
       "domain": "curia.europa.eu",
       "searched": true,
-      "candidate_count": 0,
-      "search_note": "La source CURIA a été analysée pour la période strictement comprise entre le 16 novembre 2026 et le 22 novembre 2026 inclus. Aucun contenu substantiel en propriété intellectuelle, publié pendant cette seule semaine et assorti d’une date vérifiable et d’une URL directe, n’a été identifié. Les résultats relatifs à d’autres matières, ainsi que les publications antérieures ou postérieures à cette période, ont été écartés."
+      "candidate_count": 3,
+      "search_note": "La source CURIA a été analysée pour la période strictement comprise entre le 23 novembre 2026 et le 26 novembre 2026 inclus. Trois arrêts substantiels en propriété intellectuelle ont été publiés le 25 novembre 2026. Les audiences annoncées les 24 et 26 novembre 2026 n’ont pas été retenues comme décisions ou textes publiés."
     },
     {
       "source_name": "Légifrance",
       "domain": "legifrance.gouv.fr",
       "searched": true,
       "candidate_count": 0,
-      "search_note": "La source Légifrance a été analysée pour la période strictement comprise entre le 16 novembre 2026 et le 22 novembre 2026 inclus. Aucun contenu substantiel en propriété intellectuelle — loi, décision jurisprudentielle, rapport ou actualité — n’a été identifié et retenu dans cette période. Les résultats non pertinents ou ne relevant pas de la propriété intellectuelle ont été écartés. Aucun contenu antérieur n’a été utilisé pour compléter la sélection."
+      "search_note": "Légifrance a été analysée pour la période strictement comprise entre le 23 novembre 2026 et le 26 novembre 2026 inclus. Aucun contenu substantiel en propriété intellectuelle — loi, décision de jurisprudence, rapport ou actualité — n’a été identifié avec une date de publication vérifiable dans cet intervalle. Les résultats trouvés correspondaient à des textes antérieurs, à des versions en vigueur ou à des contenus dont la date de publication ne se situait pas dans la période demandée ; ils sont donc exclus conformément aux critères de fraîcheur."
     },
     {
       "source_name": "Cour de cassation",
       "domain": "courdecassation.fr",
       "searched": true,
       "candidate_count": 0,
-      "search_note": "La source Cour de cassation a été analysée pour la période strictement comprise entre le 16 novembre 2026 et le 22 novembre 2026 inclus, sur le thème de la jurisprudence en propriété intellectuelle. Aucun contenu pertinent publié pendant cette semaine n’a pu être vérifié. Les résultats repérés ne satisfaisaient pas les critères de date et/ou de matière et sont donc exclus, sans recours à des publications antérieures."
+      "search_note": "Source Cour de cassation analysée pour la période strictement comprise entre le 23 novembre 2026 et le 26 novembre 2026 inclus. Aucun contenu substantiel en propriété intellectuelle, avec date de publication vérifiable dans cette période, n’a été identifié. Les résultats repérés concernaient des publications antérieures ou postérieures à la période demandée et ont été exclus."
     },
     {
       "source_name": "OEB",
       "domain": "epo.org",
       "searched": true,
-      "candidate_count": 3,
-      "search_note": "La source OEB a été analysée pour la période strictement comprise entre le 16 novembre 2026 et le 22 novembre 2026 inclus. Trois contenus substantiels en matière de brevets ont été retenus, chacun disposant d’une date de publication vérifiable sur epo.org."
+      "candidate_count": 2,
+      "search_note": "La source OEB a été analysée pour la période strictement limitée du 2026-11-23 au 2026-11-26 inclus. Deux contenus substantiels portant sur les brevets et publiés dans cette période ont été retenus. Aucun contenu antérieur n’a été utilisé pour compléter la sélection."
     },
     {
       "source_name": "CSPLA",
       "domain": "culture.gouv.fr",
       "searched": true,
       "candidate_count": 0,
-      "search_note": "La source CSPLA du ministère de la Culture a été analysée pour la période strictement comprise entre le 16 novembre 2026 et le 22 novembre 2026 inclus. Aucun contenu substantiel en droit d’auteur — décision, texte, rapport ou actualité — publié pendant cette semaine n’a été identifié. Les publications repérées étaient antérieures à cette période et ont donc été exclues."
+      "search_note": "La source CSPLA sur culture.gouv.fr a été analysée pour la période strictement comprise entre le 23 novembre 2026 et le 26 novembre 2026 inclus. Aucun contenu substantiel en droit d’auteur ou en propriété intellectuelle, publié pendant cette période, n’a été identifié. Conformément à la consigne de fraîcheur, aucune publication antérieure n’a été retenue."
     },
     {
       "source_name": "Sénat",
       "domain": "senat.fr",
       "searched": true,
-      "candidate_count": 3,
-      "search_note": "Source Sénat analysée. Sélection limitée aux contenus publiés entre le 16 novembre 2026 et le 22 novembre 2026 inclus. Trois contenus substantiels en propriété intellectuelle ont été retenus, tous datés et accessibles via une URL directe."
+      "candidate_count": 0,
+      "search_note": "La source Sénat (senat.fr) a été analysée pour la période strictement comprise entre le 23 novembre 2026 et le 26 novembre 2026 inclus. Aucun contenu substantiel explicitement consacré à la propriété intellectuelle — législation, décision, texte, rapport ou actualité — n’a été identifié dans cette fenêtre. Les résultats relatifs à la culture, aux droits voisins ou à la recherche ont été écartés lorsqu’ils ne relevaient pas directement de la propriété intellectuelle. Aucun contenu antérieur n’a été utilisé."
     },
     {
       "source_name": "Dreyfus & Associés – Newsletter IP",
       "domain": "linkedin.com",
       "searched": true,
       "candidate_count": 0,
-      "search_note": "La source prioritaire a été analysée : « Newsletter, August 2026 », publiée le 1er septembre 2026, donc en dehors de la période imposée du 16 au 22 novembre 2026. Les résultats LinkedIn consultés ne fournissent pas, pour cette source de newsletter, de publication datée et vérifiable dans l’intervalle demandé. Conformément à la consigne de fraîcheur, aucun contenu antérieur ou non vérifiable n’a été retenu."
+      "search_note": "La source LinkedIn de référence a été analysée, ainsi que les résultats LinkedIn accessibles pour la période strictement comprise entre le 2026-11-23 et le 2026-11-26 inclus. Aucun contenu de Dreyfus & Associés publié pendant cette période n’a été identifié. La page de référence « Newsletter, August 2026 » est datée du 2026-09-01 et a donc été exclue conformément à la consigne de fraîcheur. Aucun contenu antérieur n’a été retenu pour compléter la sélection."
     }
   ],
   "scouting_coverage": {
     "google_alert_feeds": 30,
-    "google_alert_candidates": 5
+    "google_alert_candidates": 14
   },
   "alert_trace": [
     {
       "alert_id": "juliette-1",
-      "title": "La propriété intellectuelle en entreprise : transformer les résultats de la recherche en actifs précieux.",
-      "url": "https://www.vietnam.vn/fr/so-huu-tri-tue-trong-doanh-nghiep-bien-ket-qua-nghien-cuu-thanh-tai-san-co-gia-tri",
-      "publication_date": "2026-11-22T05:57:14Z",
-      "selected": true,
-      "reason": "Sujet récent consacré à la valorisation stratégique des résultats de recherche en actifs de propriété intellectuelle, utile comme piste sur la gestion des portefeuilles d’entreprise."
+      "title": "Droit des marques et intelligence artificielle : les nouveaux enjeux de la distinctivité et de l&#39;usage.",
+      "url": "https://www.village-justice.com/articles/marques-intelligence-artificielle-epreuve-caractere-descriptif,60259.html",
+      "publication_date": "2026-11-26T08:01:06Z",
+      "selected": false,
+      "reason": "Analyse directement consacrée aux effets de l’intelligence artificielle sur la distinctivité et l’usage des marques."
     },
     {
       "alert_id": "juliette-2",
-      "title": "Huawei dévoile Osta, une nouvelle marque qui démarre fort avec un smartphone à 1 200 euros",
-      "url": "https://www.phonandroid.com/huawei-devoile-osta-une-nouvelle-marque-qui-demarre-fort-avec-un-smartphone-a-1-200-euros.html",
-      "publication_date": "2026-11-22T15:46:04Z",
-      "selected": true,
-      "reason": "Actualité vérifiable relative au lancement d’une nouvelle marque et à la stratégie de portefeuille d’un acteur technologique, malgré une portée juridique à confirmer."
+      "title": "Ressemblance ou contrefaçon ? Le flou des SUV chinois - l&#39;Opinion",
+      "url": "https://www.lopinion.fr/economie/ressemblance-ou-contrefacon-le-flou-des-suv-chinois",
+      "publication_date": "2026-11-25T15:30:20Z",
+      "selected": false,
+      "reason": "Sujet pertinent en dessins et modèles, portant sur la frontière entre ressemblance et contrefaçon dans le secteur automobile."
     },
     {
       "alert_id": "juliette-3",
-      "title": "«À vos marques , prêts, santé!» À Mondeville, 136 élèves de CE2 engagés dans un ...",
-      "url": "https://saint-nazaire.maville.com/sport/detail_-a-vos-marques-prets-sante-a-mondeville-136-eleves-de-ce2-engages-dans-un-programme-inedit-de-promotion-de-la-sante_-7580463_actu.Htm",
-      "publication_date": "2026-11-22T15:33:37Z",
+      "title": "How EUIPO mediation turned a €500000 demand into a €15000 deal - European Union",
+      "url": "https://www.euipo.europa.eu/fr/law/recent-case-law/how-euipo-mediation-turned-a-euro500-000-demand-into-a-euro15-000-deal",
+      "publication_date": "2026-11-25T11:53:01Z",
       "selected": false,
-      "reason": "Résultat sans rapport substantiel avec le droit des marques, l’expression étant employée dans un contexte de santé scolaire."
+      "reason": "Sujet institutionnel intéressant, mais moins substantiel qu’une actualité primaire ou qu’une analyse juridique approfondie, et redondant avec les contenus déjà retenus de l’EUIPO."
     },
     {
       "alert_id": "juliette-4",
-      "title": "Niederhäuser retrouve progressivement ses marques , «Wemby» frappe fort - Bluewin",
-      "url": "https://www.bluewin.ch/fr/sport/niederhaeuser-retrouve-progressivement-ses-marques-wemby-frappe-fort-li.3682492",
-      "publication_date": "2026-11-22T12:28:25Z",
+      "title": "Dix-huit procédures administratives relatives à la propriété intellectuelle seront supprimées ...",
+      "url": "https://www.vietnam.vn/fr/18-thu-tuc-hanh-chinh-ve-so-huu-tri-tue-bi-bai-bo-tu-ngay-1-3-2027",
+      "publication_date": "2026-11-25T04:30:56Z",
       "selected": false,
-      "reason": "Résultat sportif sans contenu relatif à la propriété intellectuelle, l’expression étant utilisée au sens figuré."
+      "reason": "Contenu relayé par une source secondaire étrangère, dont la portée et la vérifiabilité en droit français de la propriété intellectuelle sont limitées."
     },
     {
       "alert_id": "juliette-5",
-      "title": "Loi droits voisins presse France 2026 : ce que Google doit enfin révéler - VU Magazine",
-      "url": "https://vu-magazine.com/blog/loi-droits-voisins-presse-france-2026",
-      "publication_date": "2026-11-22T07:56:39Z",
+      "title": "[Blog] Jeux olympiques de la jeunesse de Dakar 2026 : quel héritage pour la propriété intellectuelle",
+      "url": "https://www.legal500.com/intelligence/singapore/intellectual-property/blog-jeux-olympiques-de-la-jeunesse-de-dakar-2026-quel-h%C3%A9ritage-pour-la-propri%C3%A9t%C3%A9-intellectuelle",
+      "publication_date": "2026-11-26T08:36:33Z",
       "selected": false,
-      "reason": "Sujet redondant avec le texte législatif définitivement adopté par le Sénat, retenu à partir de la source institutionnelle primaire."
+      "reason": "Présentation générale de l’héritage des Jeux olympiques de la jeunesse, sans nouveauté juridique suffisamment précise dans la période considérée."
+    },
+    {
+      "alert_id": "juliette-6",
+      "title": "Notice. Pourquoi l&#39;histoire du droit d&#39;auteur et de l&#39;int… – Les Cahiers de propriété intellectuelle",
+      "url": "https://www.erudit.org/fr/revues/cpi/2026-v38-n1-cpi011246/1129621ar/resume/",
+      "publication_date": "2026-11-26T05:44:54Z",
+      "selected": false,
+      "reason": "Publication académique récente présentant un intérêt direct pour le droit d’auteur et ses évolutions historiques et contemporaines."
+    },
+    {
+      "alert_id": "juliette-7",
+      "title": "La protection de la marque des spécialités des hauts plateaux contribue à préserver les ...",
+      "url": "https://www.vietnam.vn/fr/bao-ve-thuong-hieu-dac-san-vung-cao-giu-sinh-ke-cho-dong-bao",
+      "publication_date": "2026-11-26T03:04:47Z",
+      "selected": false,
+      "reason": "Actualité sectorielle étrangère sur la protection de marques, dépourvue d’un apport juridique suffisamment vérifiable pour la veille ciblée."
+    },
+    {
+      "alert_id": "juliette-8",
+      "title": "Sea Tow c. C-Tow : quand l&#39;enregistrement d&#39;une marque de commerce prend l&#39;eau",
+      "url": "https://droit-inc.com/conseils-carriere/opinions/sea-tow-c-c-tow-quand-lenregistrement-dune-marque-de-commerce-prend-leau",
+      "publication_date": "2026-11-25T16:19:52Z",
+      "selected": false,
+      "reason": "Commentaire secondaire relatif au droit canadien des marques, moins pertinent que les sources européennes et internationales retenues."
+    },
+    {
+      "alert_id": "juliette-9",
+      "title": "Hilton inaugure le premier hôtel de sa marque Tapestry Collection à Hong Kong",
+      "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-11-25-hilton-inaugure-le-premier-hotel-de-sa-marque-tapestry-collection-a-hong-kong.html",
+      "publication_date": "2026-11-25T15:11:20Z",
+      "selected": false,
+      "reason": "Information commerciale relative à l’implantation d’une enseigne, sans apport juridique substantiel en propriété intellectuelle."
+    },
+    {
+      "alert_id": "juliette-10",
+      "title": "Les marchandises portant atteinte à la propriété intellectuelle représentent près de la moitié ...",
+      "url": "https://fr.laodong.vn/kinh-doanh/hang-xam-pham-so-huu-tri-tue-chiem-gan-mot-nua-vi-pham-bi-xu-ly-o-ha-noi-1806437.ldo",
+      "publication_date": "2026-11-25T12:56:51Z",
+      "selected": false,
+      "reason": "Article de presse étrangère consacré à la contrefaçon, sans contenu juridique suffisamment précis ni source primaire accessible."
+    },
+    {
+      "alert_id": "juliette-11",
+      "title": "la cjue trace la frontiere entre rome I et rome II dans les affaires de contrefaçon du droit d ...",
+      "url": "https://www.lexology.com/library/detail.aspx?g=64161458-57b9-404d-928e-8565e5b8183f",
+      "publication_date": "2026-11-25T09:15:57Z",
+      "selected": false,
+      "reason": "Analyse secondaire d’une question de droit international privé, écartée en l’absence de référence primaire directement vérifiable et pour préserver l’unicité de la jurisprudence sélectionnée."
+    },
+    {
+      "alert_id": "juliette-12",
+      "title": "Wizards of the Coast attaque en justice un site qui imprime de fausses cartes Magic - IGN",
+      "url": "https://fr.ign.com/magic-the-gathering-trading-card-game/94247/wizards-of-the-coast-attaque-en-justice-un-site-qui-imprime-de-fausses-cartes-magic-the-gathering-le",
+      "publication_date": "2026-11-25T14:34:17Z",
+      "selected": false,
+      "reason": "Annonce contentieuse relayée par la presse, sans décision ni document primaire accessible et avec un intérêt juridique insuffisamment documenté."
+    },
+    {
+      "alert_id": "juliette-13",
+      "title": "Coparentalité : la volonté judiciaire d&#39;un équilibre parental renforcé - SVP",
+      "url": "https://www.svp.com/actualite/residence-alternee-et-separation-en-2026-de-nouveaux-enjeux-pour-les-parents",
+      "publication_date": "2026-11-25T13:22:58Z",
+      "selected": false,
+      "reason": "Résultat sans rapport suffisamment direct avec la propriété intellectuelle et ne correspondant pas au sujet annoncé."
+    },
+    {
+      "alert_id": "juliette-14",
+      "title": "Géographie des indications géographiques : au-delà du nom - Dalloz Actualité",
+      "url": "https://www.dalloz-actualite.fr/flash/geographie-des-indications-geographiques-au-dela-du-nom",
+      "publication_date": "2026-11-25T06:55:48Z",
+      "selected": false,
+      "reason": "Sujet relatif aux indications géographiques intéressant, mais le résultat fourni ne permet pas d’identifier avec suffisamment de précision la nouveauté juridique à retenir."
     }
   ],
   "items": [
     {
       "type": "JURISPRUDENCE",
-      "category": "Brevets",
-      "title": "Révocation d’un brevet européen à la demande expresse de son titulaire après retrait de son accord sur tout texte du brevet",
-      "court_reference": "OEB, chambre de recours, T 0855/25, 16 novembre 2026",
-      "source": "Office européen des brevets, chambre de recours technique 3.5.05, décision T 0855/25",
-      "source_url": "https://www.epo.org/boards-of-appeal/decisions/pdf/t250855eu1.pdf",
-      "publication_date": "2026-11-19",
+      "category": "Marques de l’Union européenne",
+      "title": "Le Tribunal confirme l’existence d’un risque de confusion entre les marques figuratives KROSS et CROSS TEXTILES",
+      "court_reference": "Tribunal de l’Union européenne, 25 novembre 2026, aff. T-837/25, ECLI:EU:T:2026:787",
+      "source": "EUR-Lex, arrêt du Tribunal de l’Union européenne dans l’affaire T-837/25, Kross S.A. contre EUIPO",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0837",
+      "publication_date": "2026-11-25",
       "discovered_via_juliette_alert": false,
       "juliette_alert_id": "",
       "source_access": "COMPLET",
       "access_warning": "",
-      "source_display_text": "Office européen des brevets, chambre de recours technique 3.5.05, décision T 0855/25, 19 novembre 2026.",
-      "summary": "La chambre de recours révoque le brevet européen n° 3240441, sans examen au fond de sa brevetabilité, après que son titulaire a retiré son accord sur tout texte du brevet, retiré ses requêtes et sollicité expressément la révocation. La solution procède directement de l’article 113, paragraphe 2, CBE.",
-      "retrieval_note": "La page officielle de la décision a été consultée, puis le PDF officiel directement lié a été ouvert et vérifié. Le texte intégral, les motifs et le dispositif ont effectivement été consultés. La décision est datée du 16 novembre 2026 et porte l’ECLI ECLI:EP:BA:2026:T085525.20261116. Les contenus retenus sont compris entre le 16 novembre 2026 et le 22 novembre 2026 inclus. ([epo.org](https://www.epo.org/en/boards-of-appeal/decisions/t250855eu1))",
+      "source_display_text": "EUR-Lex, arrêt du Tribunal de l’Union européenne dans l’affaire T-837/25, Kross S.A. contre EUIPO, 25 novembre 2026.",
+      "summary": "Le Tribunal rejette le recours de Kross S.A. et confirme le risque de confusion entre KROSS et CROSS TEXTILES pour des produits de la classe 25. Les éléments verbaux dominants, presque identiques et susceptibles d’être prononcés de manière identique, prévalent sur les éléments figuratifs et descriptifs secondaires.",
+      "retrieval_note": "L’URL InfoCuria fournie renvoie vers une interface dynamique dépourvue de contenu textuel directement exploitable. La recherche successive par numéro d’affaire et par ECLI a permis d’identifier le document officiel correspondant sur EUR-Lex. Le texte intégral de l’arrêt, y compris son dispositif, a été consulté. Le document retenu a été publié le 25 novembre 2026, dans la période demandée du 23 au 26 novembre 2026 inclus. La version linguistique consultée est l’anglais, langue de procédure.",
       "timeline": [
         {
-          "date": "16 novembre 2026",
-          "event": "La chambre de recours technique 3.5.05 rend la décision T 0855/25 relative au brevet européen n° 3240441."
+          "date": "6 avril 2022",
+          "event": "Kross S.A. dépose auprès de l’EUIPO une demande d’enregistrement de la marque figurative KROSS."
         },
         {
-          "date": "16 novembre 2026",
-          "event": "La chambre constate que le titulaire a retiré son accord sur le texte du brevet sous quelque forme que ce soit, retiré toutes ses requêtes en recours et demandé expressément la révocation du brevet."
+          "date": "1 septembre 2022",
+          "event": "Sik Makas Giyim Sanayi ve Ticaret AŞ forme opposition à l’enregistrement de la demande KROSS."
         },
         {
-          "date": "16 novembre 2026",
-          "event": "La chambre annule la décision attaquée et révoque le brevet, sans examen au fond de la brevetabilité."
+          "date": "2 décembre 2024",
+          "event": "La division d’opposition accueille l’opposition."
+        },
+        {
+          "date": "31 janvier 2025",
+          "event": "Kross S.A. forme un recours devant l’EUIPO contre la décision de la division d’opposition."
+        },
+        {
+          "date": "3 octobre 2025",
+          "event": "La quatrième chambre de recours de l’EUIPO rejette le recours dans l’affaire R 211/2025-4."
+        },
+        {
+          "date": "25 novembre 2026",
+          "event": "Le Tribunal de l’Union européenne rejette le recours en annulation introduit par Kross S.A."
         }
       ],
-      "introduction": "Par sa décision T 0855/25, la chambre de recours technique 3.5.05 de l’Office européen des brevets précise les conséquences procédurales du retrait, par le titulaire, de son accord sur tout texte du brevet dans le cadre d’un recours formé à la suite d’une procédure d’opposition. Saisie d’un brevet européen précédemment maintenu sous forme modifiée par la division d’opposition, la chambre n’a pas poursuivi l’examen des conditions de brevetabilité. Elle a tiré les conséquences du défaut désormais total d’assentiment du titulaire au regard de l’article 113, paragraphe 2, de la Convention sur le brevet européen, puis prononcé la révocation du brevet à la demande expresse de celui-ci. La décision présente un intérêt pratique immédiat en ce qu’elle illustre le caractère déterminant du texte soumis ou accepté par le titulaire dans toute décision de l’OEB portant sur le brevet.",
-      "facts_and_procedure": "Le litige concernait le brevet européen n° 3240441, intitulé « Cartridge for use with apparatus for heating smokable material », dont Nicoventures Trading Limited était titulaire et auquel Philip Morris Products S.A. était opposante. La décision attaquée était une décision intermédiaire de la division d’opposition ayant conclu au maintien du brevet sous une forme modifiée, sur le fondement d’une requête subsidiaire n° 7. Les deux parties avaient initialement formé un recours contre cette décision. Le titulaire a toutefois retiré son propre recours au cours de l’instance. La chambre a ensuite cité les parties à une procédure orale et a émis une notification exposant son avis provisoire conformément à l’article 15, paragraphe 1, du règlement de procédure des chambres de recours. En réponse à cette citation, le titulaire a adopté une position procédurale dépourvue d’ambiguïté : il a retiré son approbation de tout texte de délivrance, sous quelque forme que ce soit, a retiré l’ensemble de ses requêtes dans la procédure de recours, y compris sa demande de procédure orale, et a explicitement demandé la révocation du brevet litigieux. La chambre a alors annulé la procédure orale qui était prévue.",
-      "parties_arguments": "La décision ne rapporte pas d’argumentation développée des parties sur les conditions de fond de la brevetabilité, ni d’observations spécifiques de l’opposante à la suite de la demande de révocation. Elle établit, en revanche, la position procédurale claire du titulaire : celui-ci ne consentait plus à aucun texte susceptible de servir de base au maintien du brevet et sollicitait expressément sa révocation. Cette déclaration était accompagnée du retrait de toutes les requêtes pendantes en recours. Le contenu de la décision ne précise pas davantage les motifs ayant conduit le titulaire à cette démarche, ni les arguments qui avaient été discutés devant la division d’opposition ou au stade du recours. La chambre a ainsi statué à partir de l’effet procédural attaché au retrait de l’accord du titulaire, et non à l’issue d’une confrontation des moyens relatifs à la nouveauté, à l’activité inventive, à la suffisance de description ou à toute autre exigence matérielle de la CBE.",
-      "legal_question": "La question posée à la chambre était de déterminer la conséquence à tirer, dans une procédure de recours sur opposition, de la déclaration par laquelle le titulaire retire son accord sur tout texte du brevet, renonce à l’ensemble de ses requêtes et sollicite explicitement la révocation du brevet. Il s’agissait plus précisément de savoir si l’OEB pouvait encore examiner le brevet et statuer sur son maintien, notamment sous une forme modifiée, alors qu’aucun texte n’était plus soumis ou accepté par le titulaire au sens de l’article 113, paragraphe 2, CBE, ou si cette situation imposait la révocation sans examen complémentaire au fond.",
-      "reasoning": "La chambre fonde son raisonnement sur l’article 113, paragraphe 2, CBE, selon lequel l’OEB ne peut examiner le brevet et statuer sur celui-ci que dans le texte soumis par le titulaire ou accepté par lui. Cette exigence circonscrit directement l’office de l’OEB : la poursuite de l’examen, y compris dans le cadre contentieux d’une opposition suivie d’un recours, suppose l’existence d’un texte auquel le titulaire consent. En l’espèce, la chambre relève que le titulaire a retiré son accord à l’égard de tout texte de délivrance, sans réserver une requête principale ou subsidiaire susceptible de constituer une base décisionnelle. Elle relève également que la demande de révocation était expresse. Dans ces conditions, aucun texte du brevet ne pouvait être examiné ni maintenu par l’OEB. La chambre en déduit que la révocation s’impose. Elle précise expressément que cette révocation intervient sans examen substantiel de la brevetabilité. Le raisonnement ne porte donc ni sur le bien-fondé de la décision intermédiaire de la division d’opposition, ni sur la conformité d’une quelconque revendication modifiée aux exigences de la CBE. Il repose exclusivement sur l’absence de texte accepté par le titulaire, combinée à la demande non équivoque de révocation.",
-      "outcome": "La chambre de recours annule la décision attaquée et révoque le brevet européen n° 3240441. Le dispositif est cohérent avec le constat préalable selon lequel le titulaire ne consentait plus à aucun texte du brevet et demandait sa révocation. La décision a été rendue sans examen au fond de la brevetabilité. La procédure orale initialement envisagée a été annulée avant le prononcé de cette solution.",
-      "practical_relevance": "La décision rappelle que le consentement du titulaire au texte du brevet ne constitue pas une simple formalité procédurale, mais une condition nécessaire à l’exercice du pouvoir de décision de l’OEB sur le maintien du titre. Lorsqu’un titulaire retire sans équivoque son approbation à l’égard de tout texte et ne maintient aucune requête, il prive l’OEB de toute base textuelle permettant de poursuivre l’examen du brevet. Si cette position s’accompagne d’une demande expresse de révocation, la chambre peut révoquer le brevet sans trancher les questions de brevetabilité qui demeureraient par ailleurs discutées. Pour les titulaires engagés dans une procédure d’opposition ou de recours, cette solution souligne la portée décisive de la formulation des retraits et des requêtes. Pour les autres parties, elle confirme que la procédure peut se conclure par révocation sur ce seul fondement procédural, sans décision sur les griefs matériels opposés au brevet.",
+      "introduction": "Par cet arrêt, le Tribunal précise l’appréciation globale du risque de confusion entre deux marques figuratives comportant des éléments verbaux très proches pour des produits d’habillement. Saisi d’un recours dirigé contre une décision de la quatrième chambre de recours de l’EUIPO, il confirme que la comparaison doit se concentrer sur les composantes distinctives et dominantes des signes. En l’espèce, la proximité entre les termes KROSS et CROSS, jointe au caractère secondaire du terme TEXTILES et des éléments graphiques invoqués, justifiait la conclusion d’un risque de confusion au sens de l’article 8, paragraphe 1, sous b), du règlement 2017/1001.",
+      "facts_and_procedure": "Kross S.A. avait demandé l’enregistrement d’une marque de l’Union européenne figurative comprenant l’élément verbal KROSS, précédé d’un motif graphique rouge représentant une double flèche orientée vers la gauche. Après limitation intervenue au cours de la procédure administrative, la demande visait, en classe 25, les vêtements de cyclisme, les chapeaux et les articles chaussants. Sik Makas Giyim Sanayi ve Ticaret AŞ a formé opposition sur le fondement de son enregistrement international antérieur désignant l’Union européenne, relatif à une marque figurative CROSS TEXTILES. Cette marque antérieure couvre notamment des vêtements, chaussures, chapeaux, casquettes, articles de bonneterie, écharpes et autres accessoires d’habillement de la classe 25. La division d’opposition a accueilli l’opposition. La chambre de recours a ensuite rejeté le recours administratif de Kross S.A., considérant qu’il existait un risque de confusion. Par son recours fondé sur l’article 263 TFUE, Kross S.A. sollicitait l’annulation de cette dernière décision. Le Tribunal a statué sans phase orale, aucune partie n’ayant demandé la tenue d’une audience dans le délai prévu.",
+      "parties_arguments": "Kross S.A. contestait l’analyse de la chambre de recours sous l’angle de l’obligation de motivation prévue à l’article 94, paragraphe 1, du règlement 2017/1001 et sous celui du risque de confusion. Elle soutenait, notamment, que les signes ne présentaient aucune similitude visuelle dès lors que les éléments verbaux devaient, selon elle, être appréciés dans leur intégralité. Elle faisait également valoir que les différences graphiques et stylistiques étaient suffisamment marquantes pour distinguer les marques. S’agissant de la comparaison phonétique, elle estimait que le public pertinent prononcerait nécessairement le terme TEXTILES figurant dans la marque antérieure. Enfin, elle contestait l’existence d’un risque de confusion, en insistant sur le caractère spécialisé des vêtements de cyclisme, destinés selon elle à des cyclistes professionnels et distribués principalement dans des magasins spécialisés, par opposition aux vêtements usuels couverts par la marque antérieure.",
+      "legal_question": "Le Tribunal devait déterminer si la chambre de recours avait suffisamment motivé sa décision et si elle avait commis une erreur d’appréciation en concluant, au regard de l’article 8, paragraphe 1, sous b), du règlement 2017/1001, à l’existence d’un risque de confusion entre les marques figuratives KROSS et CROSS TEXTILES pour les produits concernés de la classe 25.",
+      "reasoning": "Le Tribunal rappelle que le risque de confusion doit être apprécié globalement, au regard de la perception du public pertinent et de l’ensemble des circonstances du cas d’espèce. Cette appréciation suppose que les signes ainsi que les produits ou services soient identiques ou similaires. Elle implique en outre une interdépendance entre les facteurs pertinents, de sorte qu’un degré élevé de similitude entre les signes peut compenser un degré moindre de proximité entre les produits. En l’espèce, le Tribunal retient que les produits d’habillement visés constituent des biens de consommation courante, à l’égard desquels le public pertinent fait preuve d’un degré d’attention moyen.\n\nS’agissant de la marque antérieure, le Tribunal approuve l’analyse selon laquelle le mot CROSS, écrit en grandes lettres rouges, constitue son élément distinctif et dominant. Le terme TEXTILES, présenté en caractères nettement plus petits, décrit la nature des produits concernés et est, pour cette raison, dépourvu de caractère distinctif. Dans la marque demandée, l’élément verbal KROSS domine de même l’impression d’ensemble. La double flèche rouge est relativement simple et de taille limitée. Elle peut évoquer une trace de pneu de vélo, mais ne présente pas une configuration susceptible d’influencer de manière significative l’impression globale produite par le signe. Le Tribunal qualifie dès lors cet élément de décoratif et secondaire.\n\nSur le plan visuel, les termes CROSS et KROSS diffèrent par leur première lettre, mais partagent les quatre lettres suivantes. La présence de TEXTILES dans le signe antérieur et celle d’une double flèche ainsi que d’une légère inclinaison des lettres dans le signe demandé ne suffisent pas à neutraliser la similitude résultant de la quasi-reproduction de l’élément dominant CROSS dans le terme KROSS. Le Tribunal valide donc l’appréciation d’une similitude visuelle d’un degré supérieur à la moyenne. Sur le plan phonétique, le mot KROSS peut être prononcé de manière identique à CROSS par une partie anglophone du public pertinent. Pour les consommateurs qui prononceraient également TEXTILES, les signes demeurent hautement similaires. Sur le plan conceptuel, KROSS sera compris par une partie de ce public comme une variante orthographique de CROSS, notamment dans le contexte des vêtements de cyclisme, ce qui entraîne une similitude conceptuelle moyenne. À l’inverse, aucune similitude conceptuelle n’est retenue pour les consommateurs qui n’attribueraient aucune signification à KROSS. Cette divergence ne remet toutefois pas en cause l’appréciation globale. Le Tribunal conclut que la chambre de recours pouvait légalement retenir un risque de confusion, spécialement lorsque les marques sont désignées oralement, compte tenu du souvenir imparfait que le consommateur garde habituellement d’un signe.",
+      "outcome": "Le Tribunal rejette le recours dans son intégralité. Il écarte les deux moyens invoqués par Kross S.A. et confirme ainsi la décision de la quatrième chambre de recours de l’EUIPO ayant refusé l’enregistrement de la marque figurative KROSS au regard de la marque antérieure CROSS TEXTILES. Kross S.A. est condamnée à supporter ses propres dépens ainsi que ceux exposés par Sik Makas Giyim Sanayi ve Ticaret AŞ. L’EUIPO supporte ses propres dépens, sa demande de condamnation aux dépens ayant été formulée pour la seule hypothèse de la tenue d’une audience.",
+      "practical_relevance": "L’arrêt souligne l’importance déterminante de l’identification préalable des éléments distinctifs et dominants dans les marques complexes. Un élément verbal descriptif, même intégré au signe antérieur, peut recevoir un poids limité dans la comparaison lorsque sa présentation et sa signification le relèguent au second plan. De même, un motif graphique simple, de faible taille et à vocation décorative ne suffit pas nécessairement à différencier deux signes dont les éléments verbaux dominants sont presque identiques. La décision rappelle également que l’analyse phonétique conserve une portée centrale, notamment pour les produits courants susceptibles d’être demandés oralement. Les déposants de marques figuratives comportant une variation orthographique limitée d’un terme dominant antérieur doivent donc apprécier avec une vigilance particulière la perception linguistique du public pertinent, la place visuelle des éléments verbaux et le caractère éventuellement descriptif des composantes additionnelles.",
       "illustration_page_url": "",
       "illustration_alt": ""
     },
     {
       "type": "ACTUALITE",
-      "category": "Marques et lutte contre la contrefaçon",
-      "title": "L’EUIPO présente les technologies de marquage au service de la lutte contre la contrefaçon et le piratage",
+      "category": "Droit numérique et droit d’auteur",
+      "title": "L’EUIPO recense les technologies de protection des contenus numériques contre la contrefaçon et le piratage",
       "court_reference": "",
-      "source": "Office de l’Union européenne pour la propriété intellectuelle (EUIPO)",
-      "source_url": "https://euipo.europa.eu/anti-counterfeiting-and-anti-piracy-technology-guide/fr/print/pdf/taxonomy_term/10/download",
-      "publication_date": "2026-11-17",
+      "source": "Office de l’Union européenne pour la propriété intellectuelle, Guide des technologies anti-contrefaçon et anti-piratage, « Technologies pour les médias numériques »",
+      "source_url": "https://euipo.europa.eu/anti-counterfeiting-and-anti-piracy-technology-guide/print/pdf/taxonomy_term/22",
+      "publication_date": "2026-11-26",
       "discovered_via_juliette_alert": false,
       "juliette_alert_id": "",
       "source_access": "COMPLET",
       "access_warning": "",
-      "source_display_text": "Office de l’Union européenne pour la propriété intellectuelle (EUIPO), 17 novembre 2026",
-      "summary": "L’EUIPO expose le rôle des technologies de marquage dans l’authentification des produits. Fondées sur des caractéristiques de sécurité, des motifs graphiques ou des codes, elles peuvent également soutenir la traçabilité lorsqu’un identifiant unique est intégré, avec des modalités de vérification souvent accessibles visuellement ou par smartphone.",
-      "retrieval_note": "Le document PDF officiel de deux pages a été ouvert et consulté dans son intégralité. Il comporte le titre, la présentation des technologies de marquage et les mentions finales de l’EUIPO. Le document précise que les pages ont fait l’objet d’une traduction automatique et recommande d’utiliser la version anglaise comme référence.",
+      "source_display_text": "Office de l’Union européenne pour la propriété intellectuelle, Guide des technologies anti-contrefaçon et anti-piratage, « Technologies pour les médias numériques », 26 novembre 2026",
+      "summary": "L’EUIPO présente quatre catégories de technologies susceptibles de contribuer à la protection des médias numériques contre la contrefaçon et le piratage : les DRM, le filigrane numérique, le hachage et l’empreinte numérique. Ces outils visent notamment l’identification de la nature, de l’origine et de la source des contenus.",
+      "retrieval_note": "L’URL directe fournie a d’abord rencontré un délai d’attente, puis a été effectivement ouverte comme un fichier PDF officiel de type application/pdf. Les deux pages du document ont été consultées intégralement. Le document comporte une date et une heure d’édition indiquées au 26 novembre 2026 à 00 h 47. Une version française de la page intégrale est également accessible, mais elle précise que la version anglaise constitue le texte de référence. Le document consulté relève de la période retenue du 23 au 26 novembre 2026, dates incluses. ([euipo.europa.eu](https://euipo.europa.eu/anti-counterfeiting-and-anti-piracy-technology-guide/print/pdf/taxonomy_term/22))",
       "lead_label": "Contexte",
       "paragraphs": [
-        "Dans son guide consacré aux technologies de marquage, l’EUIPO présente ces outils comme des moyens d’apposer sur les produits des caractéristiques de sécurité uniques, généralement matérialisées par des motifs graphiques ou des codes. Leur finalité principale est l’authentification, et non l’identification individualisée de chaque produit.",
-        "La résistance à la reproduction et à l’altération peut procéder de la technologie de marquage elle-même. L’Office vise notamment les propriétés chimiques et physiques d’une encre, ainsi que les informations intégrées dans un motif graphique. Ces éléments peuvent ainsi permettre de distinguer un produit authentique d’une reproduction non autorisée.",
-        "L’EUIPO relève que l’intégration d’un code unique, tel qu’un code-barres, peut étendre l’utilité de ces technologies à la traçabilité des produits tout au long de la chaîne d’approvisionnement. La vérification peut, dans de nombreux cas, être effectuée visuellement ou au moyen d’un smartphone. Le guide est présenté à titre d’information générale et ne constitue pas un conseil ou une orientation juridique ou professionnelle."
+        "Dans son Guide des technologies anti-contrefaçon et anti-piratage, l’Office de l’Union européenne pour la propriété intellectuelle recense les instruments technologiques applicables aux médias numériques. Ceux-ci sont définis comme des données présentées dans un format lisible par machine, incluant notamment les images et vidéos numériques, les fichiers audio MP3, les livres électroniques, les jeux vidéo et les bases de données.",
+        "Le document distingue quatre catégories de technologies, relevant soit des systèmes de gestion des droits numériques, soit des dispositifs de reconnaissance automatique des contenus. Les DRM sont présentés comme des mécanismes destinés à combattre la contrefaçon à grande échelle des œuvres audiovisuelles et à permettre aux titulaires de protéger, d’exercer et de gérer leurs droits dans l’environnement numérique.",
+        "Les technologies de reconnaissance automatique identifiées sont le filigrane numérique, le hachage et l’empreinte numérique. Elles ont pour point commun d’incorporer, de calculer ou de générer des informations liées à un contenu déterminé. Ces informations peuvent ensuite être détectées ou extraites afin d’identifier la nature, l’origine et la source du contenu concerné."
       ],
-      "highlight_paragraph": "L’ajout d’un code unique à une technologie de marquage peut compléter la fonction d’authentification par une fonction de traçabilité au sein de la chaîne d’approvisionnement.",
-      "practical_relevance": "Ce document fournit un cadre utile pour apprécier les fonctions respectives d’authentification et de traçabilité susceptibles d’être associées à un marquage de sécurité. Il invite à distinguer les caractéristiques intrinsèques du marquage, qui concourent à la protection contre la reproduction ou l’altération, des informations codées permettant le suivi des produits.",
+      "highlight_paragraph": "La présentation de l’EUIPO met en évidence la complémentarité entre les DRM, orientés vers la gestion et l’exercice des droits, et les technologies de reconnaissance automatique, destinées à identifier les contenus numériques et leur provenance.",
+      "practical_relevance": "Pour les titulaires de droits diffusant des contenus numériques, le guide fournit une typologie utile des outils techniques mobilisables pour la protection et l’identification des œuvres. Il invite à distinguer les mécanismes de gestion des droits des solutions permettant de relier un contenu à des informations relatives à son origine ou à sa source.",
       "illustration_page_url": "",
       "illustration_alt": ""
     },
     {
       "type": "ACTUALITE",
-      "category": "Marques et lutte contre la contrefaçon",
-      "title": "Étiquettes ultra-résistantes : une solution durable d’authentification et de traçabilité",
+      "category": "Brevets, droit comparé",
+      "title": "L’OMPI lance une base comparative consacrée à certains aspects du droit des brevets",
       "court_reference": "",
-      "source": "Office de l’Union européenne pour la propriété intellectuelle, Guide des technologies de lutte contre la contrefaçon et le piratage, « Étiquettes ultra-résistantes »",
-      "source_url": "https://euipo.europa.eu/anti-counterfeiting-and-anti-piracy-technology-guide/fr/print/pdf/node/41",
-      "publication_date": "2026-11-17",
+      "source": "Organisation Mondiale de la Propriété Intellectuelle (OMPI)",
+      "source_url": "https://www.wipo.int/fr/web/scp/w/news/2026/patent-law-at-your-fingertips-wipo-launches-a-new-comparative-database",
+      "publication_date": "2026-11-24",
       "discovered_via_juliette_alert": false,
       "juliette_alert_id": "",
       "source_access": "COMPLET",
       "access_warning": "",
-      "source_display_text": "EUIPO, Guide des technologies de lutte contre la contrefaçon et le piratage, « Étiquettes ultra-résistantes », 17 novembre 2026",
-      "summary": "L’EUIPO présente les étiquettes ultra-résistantes comme un outil d’authentification et de traçabilité conçu pour les environnements contraignants. Résistantes notamment aux températures extrêmes et à divers agents physiques ou chimiques, elles peuvent intégrer des dispositifs de sécurité dissimulés.",
-      "retrieval_note": "Le document PDF intégral a été effectivement ouvert et consulté, pages 1 à 3 incluses. Le contenu accessible comprend la présentation de la technologie, ses caractéristiques, ses usages, ses modalités de mise en œuvre, son coût ainsi que les mentions informatives et réserves de l’EUIPO. Aucun dispositif ni aucune disposition juridique ne sont applicables à ce guide technique. ([euipo.europa.eu](https://euipo.europa.eu/anti-counterfeiting-and-anti-piracy-technology-guide/fr/print/pdf/node/41))",
+      "source_display_text": "Organisation Mondiale de la Propriété Intellectuelle (OMPI), 24 novembre 2026",
+      "summary": "L’OMPI met à disposition une base comparative sur certains aspects des législations nationales et régionales en matière de brevets. Elle couvre d’ores et déjà l’état de la technique, la nouveauté, l’activité inventive et les mécanismes de divulgation non préjudiciable.",
+      "retrieval_note": "Le texte intégral de l’actualité officielle de l’OMPI, publiée le 24 novembre 2026, a été consulté. La page renvoie vers la base de données comparative, dont la page d’accès a également été ouverte. Aucun numéro d’affaire, numéro de décision ou ECLI n’est applicable à cette actualité. L’accès est qualifié de COMPLET pour le document d’actualité lui-même. ([wipo.int](https://www.wipo.int/fr/web/scp/w/news/2026/patent-law-at-your-fingertips-wipo-launches-a-new-comparative-database))",
       "lead_label": "Contexte",
       "paragraphs": [
-        "L’EUIPO présente les étiquettes ultra-résistantes comme des supports fabriqués à partir de matériaux particulièrement solides et indéchirables, destinés à demeurer lisibles et fixés dans des conditions exigeantes. Elles peuvent être combinées à des éléments de sécurité cachés, tels que des étiquettes RFID ou des codes invisibles à l’œil nu, afin de servir l’authentification ainsi que le suivi ou le traçage de produits physiques et de leurs emballages.",
-        "Les matériaux cités comprennent le vinyle, le nylon, le polyester et le polyéthylène, auxquels peut notamment s’ajouter l’aluminium. Le guide mentionne une résistance à des températures allant de -40 °C à +250 °C, ainsi qu’aux solvants, détergents, huiles, poussières, rayons ultraviolets et à l’eau de mer. Le polyester et le polyéthylène permettent en outre une adhésion sur des surfaces courbes. Ces propriétés rendent la technologie adaptée à l’expédition, au transport, au stockage extérieur, aux équipements lourds, aux conteneurs de fret et aux machines industrielles, y compris, pour certains supports, aux fours.",
-        "La mise en œuvre peut impliquer une adaptation de l’étape de fabrication ou de conditionnement à laquelle l’étiquette est apposée. Selon le volume concerné, des solutions partiellement ou entièrement automatisées sont disponibles. L’EUIPO indique que le coût est généralement assez faible, tout en soulignant qu’il varie en fonction du matériau retenu."
+        "L’Organisation Mondiale de la Propriété Intellectuelle annonce le lancement de la « Certain Aspects of National/Regional Patent Laws Database », destinée à faciliter l’accès comparé à certaines règles nationales et régionales du droit des brevets. Les informations réunies dans cet outil ont été communiquées par les membres du Comité permanent du droit des brevets.",
+        "La base couvre actuellement quatre thèmes : l’état de la technique, la nouveauté, l’activité inventive ainsi que les mécanismes de divulgation non préjudiciable, couramment désignés comme des délais de grâce. Son interface comporte des onglets thématiques, une fonction de recherche et des filtres permettant d’identifier et de comparer les approches retenues selon les juridictions.",
+        "Lorsque les informations correspondantes sont disponibles, l’outil renvoie vers une documentation complémentaire, notamment des manuels d’offices de brevets, des directives d’examen et des décisions judiciaires. L’OMPI prévoit d’étendre la base en 2027 à la suffisance de l’exposé, aux exclusions de la brevetabilité, ainsi qu’aux exceptions et limitations aux droits conférés par le brevet."
       ],
-      "highlight_paragraph": "L’association d’une étiquette résistante à des éléments de sécurité dissimulés permet de conjuguer maintien physique du marquage et fonctions d’authentification ou de traçabilité, y compris dans des environnements industriels ou logistiques contraignants.",
-      "practical_relevance": "Pour les titulaires de droits, cette technologie peut constituer un support de marquage durable lorsque les produits, emballages ou équipements sont exposés à des contraintes thermiques, chimiques ou extérieures. Le choix du matériau, de l’éventuel dispositif de sécurité intégré et du mode d’apposition doit être apprécié au regard des conditions d’utilisation et des volumes concernés.",
+      "highlight_paragraph": "La base constitue un point d’accès centralisé aux sources nationales et régionales relatives à quatre conditions ou mécanismes déterminants de la brevetabilité, avec des renvois documentaires susceptibles d’étayer une analyse juridiction par juridiction.",
+      "practical_relevance": "Cet outil peut faciliter les recherches de droit comparé lors de l’élaboration d’une stratégie de dépôt, de l’appréciation de la brevetabilité ou de l’analyse des effets d’une divulgation antérieure. Il convient toutefois de vérifier, pour chaque juridiction, la teneur et l’actualité des textes, directives et décisions auxquels la base renvoie.",
       "illustration_page_url": "",
       "illustration_alt": ""
     },
     {
       "type": "ACTUALITE",
-      "category": "Indicateurs internationaux, brevets et marques",
-      "title": "Les dépôts mondiaux de brevets et de marques atteignent des niveaux records, l’Inde dépassant 100 000 demandes annuelles de brevet",
+      "category": "Brevets et stratégie d’innovation",
+      "title": "L’OMPI promeut une analyse de la propriété intellectuelle au-delà du seul décompte des brevets",
       "court_reference": "",
-      "source": "Organisation mondiale de la propriété intellectuelle (OMPI)",
-      "source_url": "https://www.wipo.int/pressroom/en/articles/2026/article_0017.html",
-      "publication_date": "2026-11-18",
+      "source": "Organisation Mondiale de la Propriété Intellectuelle, « Beyond Patent Counts: A New Chapter for IP Analytics »",
+      "source_url": "https://www.wipo.int/en/web/patent-analytics/w/blog/2026/beyond-patent-counts-a-new-chapter-for-ip-analytics",
+      "publication_date": "2026-11-24",
       "discovered_via_juliette_alert": false,
       "juliette_alert_id": "",
       "source_access": "COMPLET",
       "access_warning": "",
-      "source_display_text": "Organisation mondiale de la propriété intellectuelle (OMPI), 18 novembre 2026",
-      "summary": "L’OMPI fait état d’une progression mondiale des dépôts de brevets et de marques en 2025. Les demandes de brevet atteignent 3,9 millions, tandis que l’Inde franchit pour la première fois 100 000 dépôts annuels. Les dépôts de dessins et modèles reculent toutefois de 4,3 %.",
-      "retrieval_note": "Le communiqué de presse officiel a été ouvert directement et son texte intégral a été consulté. La page renvoie également vers le rapport World Intellectual Property Indicators 2026 ainsi que vers sa version consultable en ligne et son fichier PDF officiel. Le fichier PDF a été identifié, mais son téléchargement n’a pas pu être mené à terme en raison de sa taille. Cette difficulté n’affecte pas la vérification du communiqué, dont le contenu intégral est accessible sur la page officielle. Le document relève de la période retenue du 16 au 22 novembre 2026 inclus.",
+      "source_display_text": "Organisation Mondiale de la Propriété Intellectuelle, « Beyond Patent Counts: A New Chapter for IP Analytics », 24 novembre 2026.",
+      "summary": "À l’issue de son troisième symposium consacré à l’analyse de la propriété intellectuelle, l’OMPI appelle à dépasser les seuls indicateurs de volume de brevets. Elle met en avant le croisement des données de titres, de marché, de recherche, d’investissement et d’entreprises pour éclairer les stratégies d’innovation.",
+      "retrieval_note": "L’URL directe a été ouverte et le texte intégral de l’article a été consulté. Aucun renvoi vers une pièce jointe PDF, une décision, un numéro d’affaire ou un ECLI n’apparaît dans le contenu accessible. L’article étant une actualité institutionnelle, il ne comporte pas de dispositif au sens juridictionnel. La publication est datée du 24 novembre 2026, soit dans la période requise du 23 au 26 novembre 2026. ([wipo.int](https://www.wipo.int/en/web/patent-analytics/w/blog/2026/beyond-patent-counts-a-new-chapter-for-ip-analytics))",
       "lead_label": "Contexte",
       "paragraphs": [
-        "L’Organisation mondiale de la propriété intellectuelle indique que les demandes de brevet déposées dans le monde ont atteint 3,9 millions en 2025, soit une progression de 6 % sur un an. Cette évolution s’inscrit dans une dynamique également favorable pour les marques : les dépôts mondiaux ont augmenté de 4,1 %, pour atteindre environ 15,9 millions de classes désignées. Ces données sont issues du rapport World Intellectual Property Indicators 2026, établi à partir des statistiques de dépôt, d’enregistrement et de renouvellement transmises par les offices de propriété intellectuelle et par l’OMPI.",
-        "L’Inde a, pour la première fois, dépassé le seuil de 100 000 demandes de brevet annuelles. Avec 105 163 demandes déposées en 2025, elle enregistre une hausse de 37,5 % par rapport à l’année précédente. Le communiqué souligne ainsi la croissance particulièrement marquée de l’activité de dépôt dans ce pays, dans un contexte de progression générale des demandes mondiales de brevet.",
-        "Les indicateurs relatifs aux dessins et modèles présentent une évolution distincte. Les dépôts mondiaux ont reculé de 4,3 % en 2025, pour représenter environ 1,5 million de dessins et modèles. La progression des brevets et des marques ne se traduit donc pas uniformément dans l’ensemble des titres de propriété industrielle suivis par l’OMPI."
+        "L’OMPI rend compte du troisième symposium annuel de sa communauté de pratique dédiée à l’analyse de la propriété intellectuelle, tenu à Genève du 29 septembre au 2 octobre 2026. Réunissant 46 participants issus de 21 organisations membres, cette rencontre a été consacrée au développement d’approches analytiques excédant le seul recensement des dépôts de brevets. L’Organisation préconise ainsi de croiser les informations relatives aux brevets avec celles portant sur les marques, les dessins et modèles, les publications scientifiques, les investissements et les entreprises.",
+        "Les travaux présentés illustrent l’intérêt de cette lecture plurielle des actifs immatériels. L’IPOS de Singapour a relevé, à partir d’une comparaison dans 25 classes de Nice, que les organisations les plus actives en matière de brevets ne sont pas nécessairement les principaux déposants de marques. Dans l’industrie viticole chilienne, l’INAPI a constaté que 56 % des établissements étudiés n’avaient jamais déposé de marque en classe 33, tandis que les 10 % les plus actifs concentraient 73 % des demandes. L’INPI du Brésil a, pour sa part, fait état d’une croissance annuelle composée de 15 % des demandes de marques de services entre 2015 et 2024, contre 11 % pour les produits.",
+        "L’article souligne également l’intégration de méthodes fondées sur l’intelligence artificielle, notamment l’analyse des citations contenues dans les brevets et la classification d’environ un million de références d’examen en 14 catégories. Créée en 2023, la communauté de pratique de l’OMPI structure ses échanges autour de quatre groupes de travail consacrés à l’intelligence artificielle et aux grands modèles de langage, aux méthodes, à la visualisation et à la narration des données, ainsi qu’à l’évaluation des bénéfices et de l’impact de l’analyse de la propriété intellectuelle."
       ],
-      "highlight_paragraph": "Le franchissement par l’Inde du seuil de 100 000 demandes annuelles de brevet, conjugué à une hausse de 37,5 % en 2025, confirme l’importance croissante de ce territoire dans le suivi international des stratégies de dépôt et de protection des innovations.",
-      "practical_relevance": "Ces données invitent les titulaires de droits à apprécier leurs stratégies internationales de dépôt au regard de l’intensification de l’activité brevets et marques dans plusieurs juridictions. Elles mettent notamment en lumière la nécessité d’un suivi attentif de l’Inde dans les portefeuilles de brevets et les démarches de surveillance concurrentielle.",
+      "highlight_paragraph": "Les analyses exposées par l’OMPI confirment que l’intensité des dépôts de brevets ne constitue pas, isolément, un indicateur suffisant du positionnement d’une organisation en propriété intellectuelle. Le rapprochement des portefeuilles de titres avec des données économiques, scientifiques et entrepreneuriales permet une appréciation plus contextualisée des dynamiques d’innovation.",
+      "practical_relevance": "Pour les titulaires de droits et les équipes en charge de la stratégie d’innovation, cette approche invite à compléter les cartographies de brevets par l’examen des portefeuilles de marques et de dessins et modèles, ainsi que par des données de recherche, d’investissement et d’activité des entreprises. Les résultats présentés montrent que ces jeux de données peuvent révéler des écarts substantiels entre l’activité inventive, la stratégie de marque et le positionnement commercial.",
       "illustration_page_url": "",
       "illustration_alt": ""
     },
     {
       "type": "ACTUALITE",
-      "category": "Brevets et transformation numérique",
-      "title": "L’OEB et la FICPI approfondissent leur dialogue sur la qualité des brevets et la transformation numérique",
+      "category": "Brevets et intelligence artificielle",
+      "title": "L’OEB échange avec les conseils en propriété industrielle britanniques sur la qualité et l’intelligence artificielle",
       "court_reference": "",
-      "source": "Office européen des brevets, actualité institutionnelle",
-      "source_url": "https://www.epo.org/de/news-events/news/epo-and-ficpi-strengthen-dialogue-patent-quality-and-digital-transformation",
-      "publication_date": "2026-11-16",
+      "source": "Office européen des brevets (OEB)",
+      "source_url": "https://www.epo.org/fr/news-events/news/annual-high-level-meeting-uk-patent-attorneys",
+      "publication_date": "2026-11-24",
       "discovered_via_juliette_alert": false,
       "juliette_alert_id": "",
       "source_access": "COMPLET",
       "access_warning": "",
-      "source_display_text": "Office européen des brevets, actualité institutionnelle, 16 novembre 2026",
-      "summary": "Réunis à Munich, l’OEB et la FICPI ont abordé la qualité, la prévisibilité et l’accessibilité du système européen des brevets. Les échanges ont notamment concerné G 1/25, les inventions relatives aux anticorps, les outils MyEPO, le dépôt DOCX et l’intelligence artificielle.",
-      "retrieval_note": "L’URL directe a été ouverte et le texte intégral de l’actualité, y compris l’ensemble de ses développements et les informations complémentaires, a été consulté. Aucune pièce jointe PDF n’a été nécessaire pour accéder au contenu intégral. Une version linguistique anglaise est également accessible sur le site de l’OEB. L’actualité ne comporte ni numéro d’affaire, ni numéro de décision propre, ni ECLI. Les autres contenus consultés, publiés en dehors de la période comprise entre le 16 novembre 2026 et le 22 novembre 2026, n’ont pas été retenus. ([epo.org](https://www.epo.org/de/news-events/news/epo-and-ficpi-strengthen-dialogue-patent-quality-and-digital-transformation))",
+      "source_display_text": "Office européen des brevets (OEB), 24 novembre 2026",
+      "summary": "L’OEB et le Chartered Institute of Patent Attorneys ont examiné les enjeux de qualité, de numérisation et d’usage responsable de l’intelligence artificielle dans la procédure de délivrance. Les échanges ont également porté sur l’harmonisation du droit matériel, les validations et la Juridiction unifiée du brevet.",
+      "retrieval_note": "Le texte intégral de l’actualité a été ouvert et consulté sur le site officiel de l’OEB. La version française consultée contient le texte intégral en anglais et porte la date du 24 novembre 2026. La version anglaise du même contenu porte la date du 23 novembre 2026. Les recherches effectuées n’ont pas permis d’identifier de pièce jointe PDF contenant un document distinct. Aucun numéro d’affaire, numéro de décision ou ECLI n’est applicable à cette actualité. ([epo.org](https://www.epo.org/fr/news-events/news/annual-high-level-meeting-uk-patent-attorneys))",
       "lead_label": "Contexte",
       "paragraphs": [
-        "L’Office européen des brevets et la Fédération internationale des conseils en propriété intellectuelle se sont réunis à Munich le 6 novembre 2026 dans le cadre de leur réunion bilatérale annuelle. Accueillie par António Campinos, président de l’OEB, la délégation de la FICPI était conduite par sa présidente, Elia Sugrañes. Les participants ont réaffirmé l’intérêt d’un dialogue régulier visant à conforter la qualité, la prévisibilité et l’accessibilité du système européen des brevets.",
-        "Les discussions ont porté sur la mise en œuvre de la décision G 1/25 de la Grande Chambre de recours relative à l’adaptation de la description. La FICPI a également fait état de préoccupations concernant l’examen des inventions portant sur des anticorps, en particulier quant à la définition structurelle et fonctionnelle des revendications ainsi qu’à l’appréciation de l’activité inventive. Les délégations ont en outre examiné les conséquences pratiques de communications erronées relatives aux formalités.",
-        "Le volet numérique a couvert les améliorations apportées à MyEPO, l’évolution du dépôt au format DOCX et la mise à disposition de documents modifiables. L’OEB a présenté son approche de l’intelligence artificielle centrée sur l’humain, ainsi que des informations relatives à son système de validation et à son soutien aux écosystèmes locaux d’innovation dans les États de validation. La réunion s’est achevée par un échange sur les travaux de l’Observatoire de l’OEB sur les brevets et les technologies et sur l’initiative Scenarios for the Future. Dans une interview postérieure, la présidente de la FICPI a évoqué les incidences possibles de la numérisation et de l’intelligence artificielle sur la recherche, la classification, la rédaction et le soutien administratif en matière de brevets."
+        "L’Office européen des brevets a accueilli à Munich, le 17 novembre 2026, une délégation du Chartered Institute of Patent Attorneys. La réunion était conduite par Christoph Ernst, vice-président de l’OEB, et Vicki Salmon, vice-présidente du CIPA. Elle s’inscrit dans le dialogue annuel entre l’Office et les représentants de la profession britannique des conseils en propriété industrielle.",
+        "Les échanges ont notamment porté sur la qualité des brevets, le plan d’action annuel de l’OEB relatif à la qualité et les pratiques d’examen. Les participants ont examiné l’utilisation responsable de l’intelligence artificielle dans l’examen des demandes de brevet. Ils ont souligné, à cet égard, l’importance de la supervision humaine et de la responsabilité professionnelle dans le recours à ces outils.",
+        "La transformation numérique de la procédure de délivrance, l’objectif d’une procédure entièrement numérique et le développement des services MyEPO ont également été abordés. Les délégations ont par ailleurs échangé sur l’harmonisation du droit matériel des brevets, notamment sur les délais de grâce, ainsi que sur le système de validation de l’OEB, les évolutions concernant la Juridiction unifiée du brevet et la formation ainsi que la certification des praticiens."
       ],
-      "highlight_paragraph": "Les échanges relatifs à G 1/25, à l’examen des revendications portant sur des anticorps et aux formalités illustrent l’attention portée par la FICPI aux effets opérationnels des pratiques de l’OEB pour les déposants et leurs mandataires.",
-      "practical_relevance": "Les praticiens sont invités à suivre la mise en œuvre de G 1/25 et les évolutions des pratiques d’examen évoquées, notamment pour les inventions relatives aux anticorps. Les développements de MyEPO, du dépôt DOCX et des documents modifiables présentent également un intérêt direct pour l’organisation des procédures de dépôt et de suivi devant l’OEB.",
+      "highlight_paragraph": "L’OEB et le CIPA ont expressément rattaché le recours à l’intelligence artificielle dans l’examen des demandes à des exigences de supervision humaine et de responsabilité professionnelle.",
+      "practical_relevance": "Cette réunion confirme que le déploiement d’outils d’intelligence artificielle dans la procédure européenne de délivrance demeure envisagé dans un cadre placé sous contrôle humain. Les utilisateurs du système européen des brevets doivent suivre les évolutions des pratiques d’examen, des services MyEPO et des travaux d’harmonisation évoqués par l’OEB.",
       "illustration_page_url": "",
       "illustration_alt": ""
     }
   ],
   "briefs": [],
-  "generated_at": "2026-11-22T23:29:54.063Z",
+  "generated_at": "2026-11-26T10:47:16.139Z",
   "status": "generated",
-  "report_url": "/public/reports/veille-2026-11-23.docx",
-  "docx_url": "/public/reports/veille-2026-11-23.docx"
+  "report_url": "/public/reports/veille-2026-11-27.docx",
+  "docx_url": "/public/reports/veille-2026-11-27.docx"
 }
