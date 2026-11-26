@@ -560,8 +560,8 @@ const resolverSchema = {
 };
 
 const resolvedSelections = [];
-for (const [index, selected] of selection.selected_items.entries()) {
-  console.log(`Résolution de la source ${index + 1}/${selection.selected_items.length}: ${selected.title}`);
+const resolveSelection = async (selected, label) => {
+  console.log(`${label}: ${selected.title}`);
   const resolutionRaw = await callOpenAI({
     model: discoveryModel,
     reasoning: { effort: "medium" },
@@ -583,29 +583,87 @@ for (const [index, selected] of selection.selected_items.entries()) {
     ].join("\n"),
     max_output_tokens: 1800,
     text: { format: { type: "json_schema", name: "resolution_source_primaire", strict: true, schema: resolverSchema } }
-  }, `Résolution source ${index + 1}`);
-  const resolution = JSON.parse(extractOutputText(resolutionRaw, `Résolution source ${index + 1}`));
+  }, label);
+  const resolution = JSON.parse(extractOutputText(resolutionRaw, label));
   if (resolution.access_level === "COMPLET" && !resolution.full_text_confirmed) {
     resolution.access_level = "PARTIEL";
     resolution.retrieval_note = `${resolution.retrieval_note} Le texte intégral n’a pas été confirmé.`;
   }
   if (!isCurrentWeekPublication(resolution.publication_date)) {
     console.warn(`Sujet écarté, date hors période après résolution: ${selected.title}`);
-    continue;
+    return;
   }
+  const primaryKey = sourceKey(resolution.primary_source_url);
+  if (!primaryKey || resolvedSelections.some((item) => sourceKey(item.resolution.primary_source_url) === primaryKey)) return;
   resolvedSelections.push({ ...selected, resolution });
-  const resolvedSubstantive = resolvedSelections.filter(({ resolution: current }) =>
-    current.access_level !== "MINIMAL" && current.verified_facts.length >= 4
-  );
-  if (chooseDiversifiedComposition(resolvedSubstantive, 1, 4)) {
+};
+const sourceKey = (value) => {
+  try {
+    const url = new URL(value);
+    if (!["https:", "http:"].includes(url.protocol)) return "";
+    url.hash = "";
+    for (const name of [...url.searchParams.keys()]) {
+      if (/^utm_/i.test(name)) url.searchParams.delete(name);
+    }
+    url.searchParams.sort();
+    return url.hostname.replace(/^www\./, "") + url.pathname.replace(/\/$/, "") + url.search;
+  } catch { return ""; }
+};
+const verifiedItems = () => resolvedSelections
+  .filter(({ resolution }) => resolution.access_level !== "MINIMAL" && resolution.verified_facts.length >= 4)
+  .sort((a, b) => Number(b.resolution.access_level === "COMPLET") - Number(a.resolution.access_level === "COMPLET"));
+const canAssembleEdition = (items) => [[1, 4, 2], [2, 3, 2], [1, 4, 3], [2, 3, 3], [0, 5, 5]]
+  .some(([cases, news, maximum]) => chooseDiversifiedComposition(items, cases, news, maximum));
+
+for (const [index, selected] of selection.selected_items.entries()) {
+  await resolveSelection(selected, `Résolution de la source ${index + 1}/${selection.selected_items.length}`);
+  if (chooseDiversifiedComposition(verifiedItems(), 1, 4)) {
     console.log("Composition vérifiée et diversifiée atteinte: arrêt des résolutions supplémentaires afin de limiter le coût API.");
     break;
   }
 }
 
-const verifiedSelections = resolvedSelections
-  .filter(({ resolution }) => resolution.access_level !== "MINIMAL" && resolution.verified_facts.length >= 4)
-  .sort((a, b) => Number(b.resolution.access_level === "COMPLET") - Number(a.resolution.access_level === "COMPLET"));
+if (!canAssembleEdition(verifiedItems())) {
+  const existing = verifiedItems();
+  const cases = existing.filter((item) => item.type === "JURISPRUDENCE").length;
+  const news = existing.filter((item) => item.type === "ACTUALITE").length;
+  console.log(`Rattrapage après vérification: ${cases} jurisprudence(s), ${news} actualité(s). Une seule recherche ciblée.`);
+  const seen = new Set([...selection.selected_items.map((item) => sourceKey(item.source_url)),
+    ...resolvedSelections.map((item) => sourceKey(item.resolution.primary_source_url))]);
+  const recoveryRaw = await callOpenAI({
+    model: discoveryModel,
+    reasoning: { effort: "medium" },
+    tools: [{ type: "web_search", filters: { allowed_domains: domains }, external_web_access: true }],
+    tool_choice: "required",
+    input: [
+      "Recherche jusqu'à quatre nouveaux sujets substantiels de propriété intellectuelle pour compléter une veille française.",
+      `Déjà vérifiés : ${cases} jurisprudence(s) et ${news} actualité(s). Vise 1 jurisprudence et 4 actualités ou, à défaut, 2 et 3, ou 5 actualités. Classe d'abord les sujets utiles pour combler le manque.`,
+      currentWeekInstruction,
+      "Privilégie des publications institutionnelles distinctes des sujets déjà trouvés. Ouvre les documents primaires et vérifie leur date de publication exacte. Ne propose ni annonce d'événement sans substance juridique, ni reprise d'un sujet déjà traité.",
+      "Utilise exclusivement des URL primaires directes sur les domaines autorisés. Laisse court_reference vide pour les actualités. Si aucun sujet ne convient, renvoie une liste vide.",
+      `Sujets à exclure : ${JSON.stringify(selection.selected_items.map(({title, source_url}) => ({title, source_url})))}`
+    ].join("\n"),
+    max_output_tokens: 2300,
+    text: { format: { type: "json_schema", name: "rattrapage_veille", strict: true, schema: {
+      type: "object", additionalProperties: false, required: ["candidates"], properties: {
+        candidates: { type: "array", maxItems: 4, items: {
+          type: "object", additionalProperties: false, properties: selectionProperties, required: Object.keys(selectionProperties)
+        } }
+      }
+    } } }
+  }, "Recherche de rattrapage");
+  const recovery = JSON.parse(extractOutputText(recoveryRaw, "Recherche de rattrapage"));
+  for (const [index, candidate] of recovery.candidates.slice(0, 4).entries()) {
+    const key = sourceKey(candidate.source_url);
+    if (!key || seen.has(key) || !isCurrentWeekPublication(candidate.publication_date)) continue;
+    seen.add(key);
+    const alert = googleAlertCandidates.find((entry) => sourceKey(entry.url) === key);
+    await resolveSelection({ ...candidate, discovered_via_juliette_alert: Boolean(alert), juliette_alert_id: alert?.alert_id || "" },
+      `Résolution de rattrapage ${index + 1}`);
+    if (canAssembleEdition(verifiedItems())) break;
+  }
+}
+const verifiedSelections = verifiedItems();
 const verifiedJurisprudences = verifiedSelections.filter((item) => item.type === "JURISPRUDENCE");
 const verifiedActualites = verifiedSelections.filter((item) => item.type === "ACTUALITE");
 const preferredSelections = chooseDiversifiedComposition(verifiedSelections, 1, 4);
@@ -951,7 +1009,7 @@ const report = {
       title: candidate.title,
       url: candidate.url,
       publication_date: candidate.publication_date,
-      selected: decision?.selected || false,
+      selected: items.some((item) => item.juliette_alert_id === candidate.alert_id),
       reason: normalizeFrenchTypography(decision?.reason || "Non retenu lors de la sélection éditoriale.")
     };
   }),
