@@ -1,394 +1,325 @@
 {
-  "week": "Du 30 novembre au 4 décembre 2026",
-  "edition_date": "2026-12-05",
-  "editorial_note": "Cette édition réunit une jurisprudence et quatre actualités publiées au cours de la semaine du 30 novembre au 4 décembre 2026. Les cinq sujets ont été retenus après vérification de leur source primaire et représentent 4 catégories éditoriales distinctes. Aucun des sujets retenus ne provient des alertes de Juliette.",
+  "week": "Du 7 décembre au 10 décembre 2026",
+  "edition_date": "2026-12-11",
+  "editorial_note": "Cette édition réunit zéro jurisprudences et cinq actualités publiées au cours de la semaine du 7 décembre au 10 décembre 2026. Les cinq sujets ont été retenus après vérification de leur source primaire et représentent 5 catégories éditoriales distinctes. Un sujet a été initialement signalé par les alertes de Juliette, puis vérifié sur sa source primaire.",
   "source_coverage": [
     {
       "source_name": "EUIPO",
       "domain": "euipo.europa.eu",
       "searched": true,
-      "candidate_count": 0,
-      "search_note": "La source EUIPO a été analysée pour la période strictement comprise entre le 2026-11-30 et le 2026-12-04 inclus. Aucun contenu substantiel portant spécifiquement sur les marques ou les dessins et modèles, avec une date de publication vérifiable dans cette période, n’a été retenu. Les résultats repérés concernaient notamment les indications géographiques artisanales et industrielles ou des ressources technologiques générales de lutte contre la contrefaçon, sans correspondre suffisamment aux thèmes demandés. Aucun contenu antérieur n’a été utilisé."
+      "candidate_count": 1,
+      "search_note": "La source EUIPO a été analysée pour la période strictement comprise entre le 2026-12-07 et le 2026-12-10 inclus. Un contenu substantiel publié dans cette période a été identifié sur la lutte contre la contrefaçon et la piraterie, avec un lien direct vers les technologies de marquage utilisées notamment pour l’authentification des produits. Aucun contenu antérieur n’a été retenu. Les résultats du 2026-12-09 correspondent à des pages constitutives du même guide et n’ont pas été ajoutés comme publications distinctes."
     },
     {
       "source_name": "OMPI",
       "domain": "wipo.int",
       "searched": true,
       "candidate_count": 3,
-      "search_note": "La source OMPI a été analysée pour la période strictement comprise entre le 2026-11-30 et le 2026-12-04 inclus. Trois contenus substantiels et datés, portant sur les brevets, les marques et l’international, ont été retenus. Aucun contenu antérieur n’a été utilisé pour compléter la sélection."
+      "search_note": "La source OMPI a été analysée, en limitant strictement la sélection aux contenus publiés du 7 au 10 décembre 2026 inclus. Trois documents substantiels correspondant aux thèmes international, brevets et marques ont été retenus. Aucun contenu antérieur n’a été utilisé."
     },
     {
       "source_name": "CJUE",
       "domain": "curia.europa.eu",
       "searched": true,
       "candidate_count": 0,
-      "search_note": "La source CURIA a été analysée pour la période strictement comprise entre le 30 novembre 2026 et le 4 décembre 2026 inclus. Les publications identifiées pendant cette période ne permettent pas de retenir, avec une date de publication vérifiable et une URL directe, jusqu’à trois contenus substantiels relevant de la propriété intellectuelle. Les résultats antérieurs ont été exclus conformément à la consigne de fraîcheur."
+      "search_note": "La source CURIA a été analysée pour la période strictement comprise entre le 7 décembre 2026 et le 10 décembre 2026 inclus. Elle recense plusieurs arrêts du Tribunal du 9 décembre 2026 en matière de marques de l’Union européenne, notamment dans les affaires Novomatic/EUIPO, Sabormex/EUIPO, Gall/EUIPO, Laboratorios Ern/EUIPO, Braune/EUIPO et Premiumsport Holding/EUIPO. Toutefois, les résultats accessibles ne fournissent pas, pour ces décisions, une URL individuelle directement vérifiable vers chaque document : seule la page de résultats InfoCuria est disponible. Afin de ne rien inventer et de respecter l’exigence d’une URL directe, candidates est laissée vide. ([infocuria.curia.europa.eu](https://infocuria.curia.europa.eu/tabs/jurisprudence?doc-date-start=2026-06-05&lang=fr&sort=doc_date-desc&utm_source=openai))"
     },
     {
       "source_name": "Légifrance",
       "domain": "legifrance.gouv.fr",
       "searched": true,
       "candidate_count": 0,
-      "search_note": "La source Légifrance a été analysée pour la période strictement comprise entre le 2026-11-30 et le 2026-12-04 inclus. Les résultats repérés durant cette période ne constituent pas des lois, décisions jurisprudentielles, rapports ou actualités substantiels en propriété intellectuelle. Conformément à la consigne de fraîcheur, aucun contenu antérieur n’a été utilisé pour compléter la sélection."
+      "search_note": "Légifrance a été analysé pour la période strictement comprise entre le 7 décembre 2026 et le 10 décembre 2026 inclus. Aucun contenu substantiel en propriété intellectuelle — loi, décision de jurisprudence, rapport ou actualité — ne présente une date de publication vérifiable dans cette période. Les résultats repérés concernent soit des textes publiés antérieurement, soit des mises à jour ou dates d’entrée en vigueur, qui ne peuvent pas être retenues conformément au critère de fraîcheur demandé."
     },
     {
       "source_name": "Cour de cassation",
       "domain": "courdecassation.fr",
       "searched": true,
       "candidate_count": 0,
-      "search_note": "La source Cour de cassation a été analysée pour la période strictement comprise entre le 30 novembre 2026 et le 4 décembre 2026 inclus. Aucun contenu substantiel en propriété intellectuelle, avec une date de publication vérifiable dans cette période, n’a été identifié. Les résultats trouvés mais publiés en dehors de cette fenêtre ont été exclus conformément à la consigne de fraîcheur."
+      "search_note": "La source Cour de cassation a été analysée pour les contenus publiés entre le 7 décembre 2026 et le 10 décembre 2026 inclus. Aucun contenu substantiel en propriété intellectuelle avec une date de publication vérifiable dans cette période n’a été identifié. Les résultats publiés avant le 7 décembre 2026 ont été écartés conformément à la consigne de fraîcheur."
     },
     {
       "source_name": "OEB",
       "domain": "epo.org",
       "searched": true,
       "candidate_count": 3,
-      "search_note": "La source OEB a été analysée pour la période strictement comprise entre le 2026-11-30 et le 2026-12-04 inclus. Trois contenus substantiels relatifs aux brevets ont été retenus. Aucun contenu antérieur à cette période n'a été utilisé pour compléter la sélection."
+      "search_note": "La source OEB a été analysée pour la période strictement comprise entre le 2026-12-07 et le 2026-12-10, dates incluses. Trois contenus substantiels et directement liés aux brevets ont été retenus, tous publiés pendant cette période. Aucun contenu antérieur n'a été utilisé pour compléter la sélection."
     },
     {
       "source_name": "CSPLA",
       "domain": "culture.gouv.fr",
       "searched": true,
       "candidate_count": 0,
-      "search_note": "La source CSPLA sur culture.gouv.fr a été analysée pour la période strictement comprise entre le 30 novembre 2026 et le 4 décembre 2026 inclus. Aucun contenu substantiel en droit d’auteur ou en propriété intellectuelle, publié et daté dans cet intervalle, n’a été identifié. Les résultats antérieurs ou non vérifiables ont été exclus conformément aux critères."
+      "search_note": "La source CSPLA du ministère de la Culture a été analysée pour la période strictement comprise entre le 7 décembre 2026 et le 10 décembre 2026 inclus. Aucun contenu substantiel et pertinent en droit d’auteur — décision, texte, rapport ou actualité — avec une date vérifiable dans cet intervalle n’a été trouvé. Conformément à la consigne de fraîcheur, aucune publication antérieure n’a été retenue ni utilisée pour compléter la sélection."
     },
     {
       "source_name": "Sénat",
       "domain": "senat.fr",
       "searched": true,
-      "candidate_count": 0,
-      "search_note": "La source Sénat (senat.fr) a été analysée pour la période strictement comprise entre le 30 novembre 2026 et le 4 décembre 2026 inclus. Aucun contenu substantiel en propriété intellectuelle relevant de la législation — décision, texte, rapport ou actualité — n’a été identifié avec une date vérifiable dans cette période. Les références antérieures ou dépourvues de date pertinente ont été exclues."
+      "candidate_count": 2,
+      "search_note": "La source Sénat a été analysée pour la période strictement comprise entre le 7 et le 10 décembre 2026 inclus, en ciblant la législation et la propriété intellectuelle. Deux contenus substantiels et directement liés au thème ont été identifiés ; aucun contenu antérieur n'a été retenu."
     },
     {
       "source_name": "Dreyfus & Associés – Newsletter IP",
       "domain": "linkedin.com",
       "searched": true,
-      "candidate_count": 1,
-      "search_note": "La source prioritaire a été analysée. La publication de référence « Newsletter, August 2026 » est datée du 1er septembre 2026 et a donc été exclue. Une publication pertinente et vérifiable a été trouvée dans la période strictement comprise entre le 30 novembre et le 4 décembre 2026 : la newsletter de novembre, publiée le 30 novembre 2026. Aucun contenu antérieur à cette période n’a été retenu."
+      "candidate_count": 0,
+      "search_note": "La source prioritaire a été analysée. La publication de référence « Newsletter, August 2026 » est datée du 2026-09-01, donc antérieure à la période exigée du 2026-12-07 au 2026-12-10. La page LinkedIn de Dreyfus & Associés a également été vérifiée pour cette période, mais aucun contenu substantiel dont la date exacte est vérifiable entre le 7 et le 10 décembre 2026 n’a pu être retenu. Conformément à la consigne de fraîcheur, aucun contenu antérieur n’est utilisé pour compléter la sélection."
     }
   ],
   "scouting_coverage": {
     "google_alert_feeds": 30,
-    "google_alert_candidates": 20
+    "google_alert_candidates": 14
   },
   "alert_trace": [
     {
       "alert_id": "juliette-1",
-      "title": "APEC 2027 : Le Vietnam assume le rôle de coordinateur de la propriété intellectuelle .",
-      "url": "https://www.vietnam.vn/fr/apec-2027-viet-nam-giu-vai-tro-dieu-phoi-so-huu-tri-tue",
-      "publication_date": "2026-12-04T05:20:10Z",
+      "title": "Patsnap fournit à l&#39;OMPI près de 50 ans de données sur les séquences de brevets",
+      "url": "https://www.lelezard.com/communique-patsnap-fournit-a-l-ompi-pres-de-50-ans-de-donnees-sur-les-sequences-de-brevets-22465534.html",
+      "publication_date": "2026-12-10T01:14:39Z",
       "selected": false,
-      "reason": "Actualité institutionnelle générale, dépourvue de contenu juridique suffisamment substantiel pour la présélection."
+      "reason": "Piste issue d’un communiqué relayé par une source secondaire, sans substance juridique suffisamment vérifiable à ce stade."
     },
     {
       "alert_id": "juliette-2",
-      "title": "Le droit de la concurrence et les droits voisins des éditeurs de presse : une alliance de circonstance",
-      "url": "https://www.dalloz-actualite.fr/flash/droit-de-concurrence-et-droits-voisins-des-editeurs-de-presse-une-alliance-de-circonstance",
-      "publication_date": "2026-12-04T05:03:38Z",
+      "title": "Prévenir le risque de contrefaçon de propriété intellectuelle dans les opérations commerciales.",
+      "url": "https://www.vietnam.vn/fr/ngan-ngua-rui-ro-xam-pham-so-huu-tri-tue-trong-hoat-dong-doanh-nghiep",
+      "publication_date": "2026-12-09T10:42:27Z",
       "selected": false,
-      "reason": "Analyse juridiquement substantielle des interactions entre droit de la concurrence et droits voisins des éditeurs de presse."
+      "reason": "Contenu généraliste et insuffisamment documenté sur le plan juridique."
     },
     {
       "alert_id": "juliette-3",
-      "title": "La propriété intellectuelle au service de la croissance et de l&#39;expansion des entreprises algériennes",
-      "url": "https://www.wipo.int/en/web/office-algeria/w/news/2026/propri%C3%A9t%C3%A9-intellectuelle-service-croissance-expansion-entreprises-alg%C3%A9riennes",
-      "publication_date": "2026-12-04T04:24:38Z",
+      "title": "La protection des brevets sera plus efficace - L'Expression: Nationale",
+      "url": "https://www.lexpressiondz.com/nationale/la-protection-des-brevets-sera-plus-efficace-412159",
+      "publication_date": "2026-12-10T01:09:56Z",
       "selected": false,
-      "reason": "Sujet institutionnel de sensibilisation à la propriété intellectuelle, moins substantiel que les actualités retenues."
+      "reason": "Sujet international éloigné du périmètre prioritaire de la veille et dépourvu de source primaire identifiable."
     },
     {
       "alert_id": "juliette-4",
-      "title": "La propriété intellectuelle au service de la croissance et de l&#39;expansion des entreprises algériennes",
-      "url": "https://www.wipo.int/fr/web/office-algeria/w/propri%C3%A9t%C3%A9-intellectuelle-service-croissance-expansion-entreprises-alg%C3%A9riennes",
-      "publication_date": "2026-12-03T22:07:19Z",
+      "title": "Brevet européen délivré : la licence sur le brevet français devient caduque",
+      "url": "https://www.lemag-juridique.com/articles/propriete-intelectuelle-brevet-europeen-delivre-licence-sur-brevet-francais-devient-caduque-12323.htm",
+      "publication_date": "2026-12-09T19:17:46Z",
       "selected": false,
-      "reason": "Doublon de l’alerte juliette-3 et contenu relevant de la même institution déjà représentée par une autre actualité."
+      "reason": "Sujet jurisprudentiel récent portant sur les effets de la délivrance d’un brevet européen sur une licence de brevet français."
     },
     {
       "alert_id": "juliette-5",
-      "title": "Parasitisme économique : la notoriété d&#39;une marque ne suffit pas. - Village de la Justice",
-      "url": "https://www.village-justice.com/articles/parasitisme-economique-notoriete-une-marque-suffit-pas,60443.html",
-      "publication_date": "2026-12-03T16:00:28Z",
+      "title": "L&#39;IA pour le développement de médicaments | epo.org",
+      "url": "https://www.epo.org/fr/searching-for-patents/technology-platforms/ai-medicine/ai-for-drug-development",
+      "publication_date": "2026-12-09T16:49:01Z",
       "selected": false,
-      "reason": "Commentaire secondaire d’une décision relative au parasitisme et aux marques, moins vérifiable qu’une source juridictionnelle directe."
+      "reason": "Doublon thématique avec l’actualité institutionnelle de l’OEB consacrée aux brevets liés à l’intelligence artificielle en médecine."
     },
     {
       "alert_id": "juliette-6",
-      "title": "Le CSPLA lance une mission relative à la protection de la création publicitaire par le droit d ...",
-      "url": "https://www.culture.gouv.fr/nous-connaitre/organisation-du-ministere/conseil-superieur-de-la-propriete-litteraire-et-artistique-cspla/actualites-du-cspla/le-cspla-lance-une-mission-relative-a-la-protection-de-la-creation-publicitaire-par-le-droit-d-auteur-et-les-droits-voisins",
-      "publication_date": "2026-12-03T10:31:56Z",
+      "title": "Les entreprises vietnamiennes valorisent davantage les droits d&#39;auteur et la propriété intellectuelle.",
+      "url": "https://www.vietnam.vn/fr/doanh-nghiep-viet-nang-tam-gia-tri-ban-quyen-va-tai-san-tri-tue",
+      "publication_date": "2026-12-09T11:08:32Z",
       "selected": false,
-      "reason": "Lancement officiel d’une mission consacrée à la protection de la création publicitaire par le droit d’auteur et les droits voisins."
+      "reason": "Article généraliste ne présentant pas d’apport juridique suffisamment individualisé."
     },
     {
       "alert_id": "juliette-7",
-      "title": "ABL Diagnostics prolonge la protection par brevet des technologies acquises auprès de Texcell",
-      "url": "https://www.boursedirect.fr/fr/actualites/categorie/actualites-financieres/abl-diagnostics-prolonge-la-protection-par-brevet-des-technologies-acquises-aupres-de-texcell-zone-bourse-59c8a39e7e69ad330635c2b0e0824d4c5dd1bf3a",
-      "publication_date": "2026-12-03T05:23:26Z",
+      "title": "Intégrer la propriété intellectuelle dans la stratégie commerciale d&#39;une entreprise.",
+      "url": "https://www.vietnam.vn/fr/dua-tai-san-tri-tue-vao-chien-luoc-kinh-doanh-cua-doanh-nghiep",
+      "publication_date": "2026-12-09T10:25:46Z",
       "selected": false,
-      "reason": "Information principalement financière et corporate, sans contenu juridique suffisamment établi en matière de brevets."
+      "reason": "Sujet de sensibilisation générale, sans analyse juridique primaire suffisamment vérifiable."
     },
     {
       "alert_id": "juliette-8",
-      "title": "L&#39;Oréal vers des suppressions de postes au sein de trois marques américaines",
-      "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-04-loreal-vers-des-suppressions-de-postes-au-sein-de-trois-marques-americaines.html",
-      "publication_date": "2026-12-04T07:48:08Z",
+      "title": "Le métavers et la recomposition de la propriété industrielle au Maghreb - Village de la Justice",
+      "url": "https://www.village-justice.com/articles/metavers-recomposition-propriete-industrielle-maghreb-approche-comparative,60489.html",
+      "publication_date": "2026-12-10T08:28:31Z",
       "selected": false,
-      "reason": "Actualité économique relative à des suppressions de postes, sans apport identifiable en droit des marques."
+      "reason": "Analyse récente consacrée aux interactions entre métavers et propriété industrielle, avec une ouverture sur les marques, dessins et modèles et brevets."
     },
     {
       "alert_id": "juliette-9",
-      "title": "Droits d&#39;auteur et droits voisins : 10 recommandations pour contrer la captation de valeur ...",
-      "url": "https://www.cbnews.fr/medias/droits-auteur-droits-voisins-10-recommandations-contrer-captation-valeur-les-geants-du",
-      "publication_date": "2026-12-04T05:00:51Z",
+      "title": "Melrose Industries s&#39;envole après des marques d&#39;intérêt de Advent et Bain Capital",
+      "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-09-melrose-industries-senvole-apres-des-marques-dinteret-de-advent-et-bain-capital.html",
+      "publication_date": "2026-12-09T17:07:12Z",
       "selected": false,
-      "reason": "Présentation d’un rapport consacré à la captation de valeur et à la rémunération des titulaires de droits d’auteur et de droits voisins."
+      "reason": "Résultat sans rapport avec le droit des marques au sens de la propriété intellectuelle."
     },
     {
       "alert_id": "juliette-10",
-      "title": "Guide Faire affaire au Canada | Blake, Cassels &amp; Graydon LLP - JDSupra",
-      "url": "https://www.jdsupra.com/legalnews/guide-faire-affaire-au-canada-4399567/",
-      "publication_date": "2026-12-04T04:10:39Z",
+      "title": "Martim Marques FC 27 : note 65, stats et styles de jeu | All Football",
+      "url": "https://m.dongqiudi.com/fr/fc27/player/276658-martim-marques",
+      "publication_date": "2026-12-09T14:32:51Z",
       "selected": false,
-      "reason": "Guide général sur le droit de la propriété intellectuelle au Canada, sans actualité juridique ciblée."
+      "reason": "Résultat manifestement étranger à la propriété intellectuelle."
     },
     {
       "alert_id": "juliette-11",
-      "title": "Patrimoine : l&#39;Unesco inscrit le “zellidje” algérien, le Maroc obtient un amendement - TelQuel",
-      "url": "https://mobile.telquel.ma/2026/12/03/patrimoine-lunesco-inscrit-le-zellidje-algerien-le-maroc-obtient-un-amendement_2021149",
-      "publication_date": "2026-12-03T23:38:05Z",
-      "selected": false,
-      "reason": "Sujet culturel et géopolitique relatif au patrimoine, sans contenu juridique suffisamment vérifiable en propriété intellectuelle."
+      "title": "Droits voisins de la presse : l&#39; Arcom comme juge de paix - Livres Hebdo",
+      "url": "https://www.livreshebdo.fr/article/droits-voisins-de-la-presse-larcom-comme-juge-de-paix",
+      "publication_date": "2026-12-09T14:21:20Z",
+      "selected": true,
+      "reason": "Article consacré au rôle de l’Arcom dans la mise en œuvre des droits voisins de la presse, en lien direct avec les débats législatifs récents."
     },
     {
       "alert_id": "juliette-12",
-      "title": "Zellidje algérien inscrit à l&#39;UNESCO sans exclusivité - Yabiladi.com",
-      "url": "https://www.yabiladi.com/articles/details/209547/zellidje-algerien-inscrit-l-unesco-sans.html",
-      "publication_date": "2026-12-03T22:50:58Z",
+      "title": "Coup dur pour Anker : plusieurs chargeurs sans fil interdits de vente en France - iGeneration",
+      "url": "https://www.igen.fr/accessoires/2026/12/coup-dur-pour-anker-plusieurs-chargeurs-sans-fil-interdits-de-vente-en-france-159721",
+      "publication_date": "2026-12-09T18:29:39Z",
       "selected": false,
-      "reason": "Doublon thématique des alertes relatives à l’inscription du zellidje et dépourvu de source primaire identifiable."
+      "reason": "Information de presse relative à un contentieux de brevet, mais sans accès identifié à la décision ou à une source primaire suffisamment vérifiable."
     },
     {
       "alert_id": "juliette-13",
-      "title": "Le Tchad prend la tête de l&#39;Organisation africaine de la propriété intellectuelle (OAPI) avec ...",
-      "url": "https://tchadinfos.com/2026/12/03/le-tchad-prend-la-tete-de-lorganisation-africaine-de-la-propriete-intellectuelle-oapi-avec-boukar-michel/",
-      "publication_date": "2026-12-03T22:05:33Z",
+      "title": "Le Maroc veut mieux protéger son patrimoine immatériel contre la spoliation - Atlasinfo",
+      "url": "https://atlasinfo.fr/le-maroc-veut-mieux-proteger-son-patrimoine-immateriel-contre-la-spoliation",
+      "publication_date": "2026-12-09T15:43:09Z",
       "selected": false,
-      "reason": "Actualité institutionnelle sur la gouvernance de l’OAPI, sans substance normative ou contentieuse suffisante."
+      "reason": "Sujet institutionnel et politique trop général, sans contenu juridique suffisamment précis."
     },
     {
       "alert_id": "juliette-14",
-      "title": "Contrefaçon du droit d&#39;auteur : ressemblances, originalité et preuve dans la jurisprudence récente",
-      "url": "https://kohenavocats.com/contrefacon-droit-auteur-ressemblances-originalite-preuve-2024-2026/",
-      "publication_date": "2026-12-03T18:09:35Z",
+      "title": "Le service des douanes élabore un programme d&#39;action coordonné pour lutter contre les ...",
+      "url": "https://www.vietnam.vn/fr/cuc-hai-quan-xay-dung-chuong-trinh-phoi-hop-hanh-dong-dau-tranh-ngan-chan-va-xu-ly-hanh-vi-xam-pham-quyen-so-huu-tri-tue",
+      "publication_date": "2026-12-09T10:44:34Z",
       "selected": false,
-      "reason": "Article doctrinal secondaire portant sur une jurisprudence antérieure, sans décision primaire directement accessible."
-    },
-    {
-      "alert_id": "juliette-15",
-      "title": "Drôme. Revol, Lafuma, Fermob... Les braderies de marques , les rendez-vous des bonnes ...",
-      "url": "https://www.ledauphine.com/economie/2026/12/03/revol-lafuma-fermob-les-braderies-de-marques-les-rendez-vous-des-bonnes-affaires-en-periode-de-crise",
-      "publication_date": "2026-12-03T17:23:38Z",
-      "selected": false,
-      "reason": "Information commerciale sur des ventes de marques, sans enjeu juridique de propriété intellectuelle suffisamment caractérisé."
-    },
-    {
-      "alert_id": "juliette-16",
-      "title": "Luxe &amp; Beauté : la performance digitale des marques premium - E-marketing.fr",
-      "url": "https://www.e-marketing.fr/brandvoice/luxe-beaute-la-performance-digitale-des-marques-premium",
-      "publication_date": "2026-12-03T14:57:52Z",
-      "selected": false,
-      "reason": "Contenu de communication commerciale consacré à la performance numérique des marques."
-    },
-    {
-      "alert_id": "juliette-17",
-      "title": "Zellige : l&#39;UNESCO valide le dossier algérien sans lui en attribuer l&#39;origine - LeSiteinfo.com",
-      "url": "https://www.lesiteinfo.com/maroc/688209-zellige-lunesco-valide-le-dossier-algerien-sans-lui-en-attribuer-lorigine.html",
-      "publication_date": "2026-12-04T06:12:29Z",
-      "selected": false,
-      "reason": "Doublon des alertes relatives au zellidje et sujet principalement patrimonial, sans portée juridique établie."
-    },
-    {
-      "alert_id": "juliette-18",
-      "title": "RDC-Afrique : les leçons de l&#39;innovation chinoise évoquées pour bâtir des économies ...",
-      "url": "https://acp.cd/culture/rdc-afrique-les-lecons-de-linnovation-chinoise-evoquees-pour-batir-des-economies-creatives-africaines/",
-      "publication_date": "2026-12-04T02:38:35Z",
-      "selected": false,
-      "reason": "Compte rendu général d’un échange sur les économies créatives, sans contenu juridique suffisamment précis."
-    },
-    {
-      "alert_id": "juliette-19",
-      "title": "Arrêt du Tribunal (huitième chambre) du 2 décembre 2026, Grupo Puntacana, SA contre ...",
-      "url": "https://kohenavocats.com/jurisprudences/arret-du-tribunal-huitieme-chambre-du-2-decembre-2026-grupo-puntacana-sa-contre-office-de-lunion-europeenne-pour-la-propriete-intellectuelle-t-204-26/",
-      "publication_date": "2026-12-02T15:36:10Z",
-      "selected": false,
-      "reason": "Décision récente du Tribunal de l’Union relative à l’examen du risque de confusion entre marques."
-    },
-    {
-      "alert_id": "juliette-20",
-      "title": "Arrêt du Tribunal (sixième chambre) du 2 décembre 2026, Grupa Azoty Zakłady Fosforowe ...",
-      "url": "https://kohenavocats.com/jurisprudences/arret-du-tribunal-sixieme-chambre-du-2-decembre-2026-grupa-azoty-zaklady-fosforowe-sp-z-o-o-contre-office-de-lunion-europeenne-pour-la-propriete-intellectuelle-t-26-26/",
-      "publication_date": "2026-12-02T15:36:09Z",
-      "selected": false,
-      "reason": "Autre décision récente en matière de risque de confusion, écartée afin d’éviter de retenir plusieurs décisions proches et de préserver la diversité thématique."
+      "reason": "Article généraliste relatif à la lutte douanière contre les atteintes aux droits de propriété intellectuelle, sans apport juridique individualisé."
     }
   ],
   "items": [
     {
-      "type": "JURISPRUDENCE",
-      "category": "Brevets",
-      "title": "Optis c. Apple : la Cour suprême du Royaume-Uni encadre la détermination des redevances FRAND",
-      "court_reference": "Cour suprême du Royaume-Uni, Optis v Apple [2026] UKSC 40",
-      "source": "Cour suprême du Royaume-Uni",
-      "source_url": "https://supremecourt.uk/uploads/uksc_2025_0144_0145_judgment_7abdecdbbe.pdf",
-      "publication_date": "2026-12-02",
+      "type": "ACTUALITE",
+      "category": "Lutte contre la contrefaçon et marques",
+      "title": "Guide de l’EUIPO sur les technologies de marquage anti-contrefaçon et anti-piratage",
+      "court_reference": "",
+      "source": "EUIPO, Anti-Counterfeiting and Anti-Piracy Technology Guide, Marking Technologies",
+      "source_url": "https://euipo.europa.eu/anti-counterfeiting-and-anti-piracy-technology-guide/print/pdf/taxonomy_term/10#page=1",
+      "publication_date": "2026-12-07",
       "discovered_via_juliette_alert": false,
       "juliette_alert_id": "",
       "source_access": "COMPLET",
       "access_warning": "",
-      "source_display_text": "Cour suprême du Royaume-Uni, 2 décembre 2026",
-      "summary": "La Cour suprême annule l’évaluation FRAND arrêtée par la Cour d’appel dans le litige opposant Optis à Apple. Elle écarte notamment le recours déterminant à la licence Google, renvoie l’évaluation à la High Court et affirme la prise en compte de la prescription pour les ventes passées.",
-      "retrieval_note": "La page WIPO Lex indiquée n'était pas directement accessible. La recherche a été poursuivie à partir du titre, de la référence [2026] UKSC 40 et du numéro d'affaire UKSC/2025/0145. L'arrêt intégral officiel de la Cour suprême du Royaume-Uni a été ouvert et consulté, y compris ses motifs et son dispositif, aux paragraphes 221 et 222. Le document a été publié le 2 décembre 2026, soit dans la période comprise entre le 30 novembre et le 4 décembre 2026 inclus.",
-      "timeline": [
-        {
-          "date": "février 2019",
-          "event": "Optis introduit devant la High Court de Londres une action fondée sur l’atteinte alléguée à sept brevets britanniques et sollicite la détermination des conditions FRAND d’une licence mondiale."
-        },
-        {
-          "date": "juin-juillet 2022",
-          "event": "La High Court tient le procès consacré aux questions restant à trancher, dont la fixation des conditions FRAND de la licence mondiale du portefeuille Optis."
-        },
-        {
-          "date": "9 mars 2023",
-          "event": "Le juge de première instance communique un projet de jugement aux parties."
-        },
-        {
-          "date": "10 mai 2023",
-          "event": "Le jugement de première instance est rendu dans sa version révisée."
-        },
-        {
-          "date": "2026-12-02",
-          "event": "La Cour suprême accueille l’appel, annule la détermination de la Cour d’appel et renvoie l’évaluation du taux FRAND ainsi que du montant forfaitaire à la High Court, devant un autre juge."
-        }
+      "source_display_text": "EUIPO, Anti-Counterfeiting and Anti-Piracy Technology Guide, Marking Technologies, 7 décembre 2026.",
+      "summary": "L’EUIPO présente les technologies de marquage comme des outils d’authentification reposant sur l’apposition d’éléments de sécurité uniques. Ces solutions peuvent également concourir à la traçabilité lorsqu’elles intègrent un code unique et sont, pour les plus courantes, contrôlables visuellement ou par téléphone intelligent.",
+      "retrieval_note": "L’URL directe a été ouverte comme document PDF officiel. Le document comporte deux pages. Le contenu intégral a été consulté, y compris la page présentant les technologies de marquage et la page contenant les mentions d’information et de responsabilité de l’EUIPO. La date affichée dans le document est le 7 décembre 2026 à 05 h 44. Aucun numéro d’affaire, numéro de décision ou ECLI n’est applicable ou indiqué.",
+      "lead_label": "Contexte",
+      "paragraphs": [
+        "L’EUIPO consacre une fiche de son Anti-Counterfeiting and Anti-Piracy Technology Guide aux technologies de marquage. Celles-ci reposent sur l’apposition, sur les produits, d’éléments de sécurité uniques, principalement sous la forme de motifs graphiques ou de codes. Leur fonction première est l’authentification des produits, et non leur identification individuelle.",
+        "La résistance à la reproduction et à l’altération peut résulter des propriétés chimiques ou physiques de la solution employée, ou de la difficulté à reproduire les informations intégrées au marquage. L’EUIPO relève que les technologies de marquage couramment utilisées peuvent, dans de nombreux cas, être vérifiées visuellement ou à l’aide d’un téléphone intelligent.",
+        "Lorsqu’elles intègrent un code unique, tel qu’un code-barres, ces technologies peuvent également participer à la traçabilité des produits au sein de la chaîne d’approvisionnement. Le document revêt toutefois une portée exclusivement générale et informative. L’EUIPO précise qu’il ne constitue ni un conseil juridique, ni une prestation de conseil, ni une recommandation professionnelle."
       ],
-      "introduction": "L’arrêt concerne la détermination judiciaire de conditions de licence équitables, raisonnables et non discriminatoires, dites FRAND, pour un portefeuille mondial de brevets essentiels à des normes de télécommunications mobiles. Optis, titulaire d’un portefeuille de brevets déclarés essentiels auprès de l’ETSI, demandait à Apple une licence couvrant notamment l’utilisation de technologies 3G et 4G dans ses produits. La Cour suprême était saisie, d’une part, de la méthode retenue par la Cour d’appel pour évaluer la redevance et, d’autre part, de l’incidence des délais de prescription sur la valorisation des ventes passées. Elle relève que l’exercice de valorisation demeure nécessairement factuel et évaluatif, tout en rappelant qu’une décision juridictionnelle doit reposer sur une méthode rationnellement justifiée et sur des éléments de comparaison réellement exploitables. ([supremecourt.uk](https://supremecourt.uk/uploads/uksc_2025_0144_0145_judgment_7abdecdbbe.pdf))",
-      "facts_and_procedure": "Le portefeuille Optis regroupait, à l’époque du procès, 135 familles de brevets, ou 83 familles après exclusion de celles couvertes par une licence directe entre Apple et Ericsson. Les brevets avaient été déclarés essentiels à une ou plusieurs normes cellulaires et étaient assortis de l’engagement de concéder des licences FRAND prévu par la politique de propriété intellectuelle de l’ETSI. Après l’échec des négociations engagées à la fin de l’année 2016 ou au début de l’année 2017, Optis a engagé l’instance britannique. Les procès techniques ont finalement établi la validité des sept brevets britanniques invoqués, dont six ont été déclarés essentiels et contrefaits, sous réserve de la prise d’une licence FRAND. Le juge de première instance avait cependant rejeté les méthodes soumises par les parties et leurs experts, puis élaboré sa propre méthode dans un projet de jugement. La Cour d’appel a annulé cette évaluation et a elle-même fixé le montant de la licence à 502 millions de dollars américains, hors intérêts. ([supremecourt.uk](https://supremecourt.uk/uploads/uksc_2025_0144_0145_judgment_7abdecdbbe.pdf))",
-      "parties_arguments": "Apple contestait la faculté de la Cour d’appel de substituer sa propre évaluation à celle de la High Court, en faisant valoir que la détermination d’un taux FRAND constituait un exercice intensément factuel, relevant normalement du juge du fond. Elle soutenait également que les délais de prescription devaient être pris en compte pour la valorisation de la renonciation aux recours relatifs aux ventes antérieures. Optis avait renoncé devant la Cour d’appel à défendre une approche ad valorem et ne se prévalait plus, parmi ses propres licences, que de la licence Google. La Cour d’appel avait retenu cette dernière, mise à l’échelle à partir de la part du portefeuille dans le total des brevets essentiels déclarés, comme l’un des deux principaux points d’appui de son évaluation, avec certaines licences conclues par Apple. ([supremecourt.uk](https://supremecourt.uk/uploads/uksc_2025_0144_0145_judgment_7abdecdbbe.pdf))",
-      "legal_question": "La Cour suprême devait déterminer si la Cour d’appel pouvait légitimement procéder elle-même à une nouvelle fixation des conditions FRAND après avoir annulé l’analyse du premier juge et, dans l’affirmative, si son recours à la licence Google comme élément de comparaison rendait son évaluation viciée. Elle devait également préciser si une licence FRAND portant sur des ventes antérieures peut exiger paiement au titre de périodes pour lesquelles les actions correspondantes sont prescrites, ainsi que le point de départ pertinent de toute neutralisation du temps écoulé au cours des négociations.",
-      "reasoning": "La Cour confirme d’abord que la Cour d’appel disposait du pouvoir discrétionnaire de procéder elle-même à une nouvelle évaluation, dès lors qu’elle estimait disposer du matériel nécessaire et que cette solution était susceptible d’éviter les coûts et délais d’un nouveau procès. Elle considère néanmoins que l’évaluation ainsi opérée était erronée. Les licences Apple conclues avec Ericsson, InterDigital et Nokia pouvaient, selon elle, être regardées comme des comparables fiables, sous réserve de l’appréciation propre au juge chargé de la valorisation. En revanche, la licence Google ne pouvait servir à démontrer qu’un taux issu de ces licences serait trop faible. Les analyses du premier juge et les vérifications opérées par la Cour d’appel avaient elles-mêmes mis en évidence le caractère excessif du taux implicite résultant de cette licence. La Cour suprême ajoute que le coût et le risque d’un contentieux peuvent influencer un accord de licence, sans que l’accord ainsi conclu reflète nécessairement la juste valeur du portefeuille. S’agissant de la prescription, elle juge qu’il n’est, en principe, ni équitable ni raisonnable d’exiger une rémunération en échange de l’abandon de prétentions déjà prescrites. Elle admet toutefois que le temps écoulé depuis l’ouverture des négociations ne doit généralement pas profiter à un implémenteur qui prolongerait celles-ci : il convient, à cette fin, de traiter le délai comme suspendu à compter du début des négociations. ([supremecourt.uk](https://supremecourt.uk/uploads/uksc_2025_0144_0145_judgment_7abdecdbbe.pdf))",
-      "outcome": "La Cour suprême accueille l’appel et annule la détermination de la Cour d’appel. Elle confirme que l’évaluation initiale de la High Court était viciée et que la Cour d’appel était fondée à l’annuler, mais juge que cette dernière a commis une erreur en accordant un poids déterminant à la licence Google. L’affaire est renvoyée à la High Court devant un juge différent de celui ayant statué en première instance. Celui-ci devra fixer le taux FRAND et le montant forfaitaire corrélatif en procédant selon une analyse de type comparable, sans retenir la licence Google et en considérant notamment les licences Apple conclues avec Ericsson, InterDigital et Nokia. La Cour précise qu’aucun besoin évident de preuve complémentaire ne ressort du dossier, cette question relevant toutefois de la gestion de l’instance de renvoi. ([supremecourt.uk](https://supremecourt.uk/uploads/uksc_2025_0144_0145_judgment_7abdecdbbe.pdf))",
-      "practical_relevance": "La décision apporte un encadrement substantiel de l’usage des licences comparables dans les contentieux relatifs aux brevets essentiels à une norme. Une licence ne saurait être utilisée comme repère de valorisation sans examen de sa capacité à refléter des conditions FRAND, notamment lorsqu’elle a pu être influencée par les coûts de transaction ou de contentieux. La Cour impose par ailleurs au juge appelé à fixer les conditions d’une licence de déterminer un taux unique, sans privilégier le haut ou le bas d’une prétendue fourchette au bénéfice de l’une des parties. Enfin, elle clarifie l’articulation entre les engagements FRAND et la prescription : les périodes antérieures déjà prescrites lors du début des négociations doivent, en principe, être exclues, tandis que l’écoulement du temps pendant ces négociations ne doit pas réduire la rémunération due. ([supremecourt.uk](https://supremecourt.uk/uploads/uksc_2025_0144_0145_judgment_7abdecdbbe.pdf))",
+      "highlight_paragraph": "L’intégration d’un code unique dans un dispositif de marquage permet d’associer une fonction de traçabilité à l’objectif principal d’authentification, dans les limites des caractéristiques de la technologie retenue.",
+      "practical_relevance": "Cette fiche fournit un point de repère pour l’évaluation des dispositifs de marquage dans une stratégie de lutte contre la contrefaçon. Elle distingue l’authentification, qui constitue leur finalité principale, de la traçabilité, susceptible d’être apportée lorsque le marquage intègre un code unique.",
       "illustration_page_url": "",
       "illustration_alt": ""
     },
     {
       "type": "ACTUALITE",
-      "category": "Brevets et innovation",
-      "title": "L’OMPI sensibilise les innovateurs de santé à Singapour à l’exploitation stratégique des brevets",
+      "category": "Brevets et intelligence artificielle",
+      "title": "Le brevetage de l’intelligence artificielle en médecine progresse de 22 % par an, porté notamment par les acteurs européens",
       "court_reference": "",
-      "source": "Organisation Mondiale de la Propriété Intellectuelle, Bureau de Singapour",
-      "source_url": "https://www.wipo.int/en/web/office-singapore/w/news/2026/wipo-singapore-office-promotes-ip-awareness-among-healthcare-innovators-at-nhg-health-seminar",
-      "publication_date": "2026-12-02",
+      "source": "Office européen des brevets, Artificial intelligence in medicine: Global trends, technological developments and the competitive landscape",
+      "source_url": "https://link.epo.org/web/business/technology-insight-reports/en-ai-medicine.pdf",
+      "publication_date": "2026-12-10",
       "discovered_via_juliette_alert": false,
       "juliette_alert_id": "",
       "source_access": "COMPLET",
       "access_warning": "",
-      "source_display_text": "Organisation Mondiale de la Propriété Intellectuelle, Bureau de Singapour, 2 décembre 2026",
-      "summary": "Le Bureau de Singapour de l’OMPI a participé à un séminaire de NHG Health consacré à l’intégration de la propriété intellectuelle dans l’innovation en santé. La présentation a mis l’accent sur l’information brevets, les stratégies adaptées aux établissements de santé et la valorisation des actifs incorporels.",
-      "retrieval_note": "L’URL directe a été ouverte et le texte intégral de l’actualité a été consulté. La publication est datée du 2 décembre 2026, soit dans la période comprise entre le 30 novembre et le 4 décembre 2026 inclus. Aucun fichier PDF, numéro d’affaire, numéro de décision ou ECLI n’est applicable à cette actualité. Aucun document intégral alternatif nécessaire à la vérification n’a été identifié sur la page consultée.",
-      "lead_label": "Contexte",
+      "source_display_text": "Office européen des brevets, Artificial intelligence in medicine: Global trends, technological developments and the competitive landscape, 10 décembre 2026",
+      "summary": "Le rapport de l’OEB relève une croissance annuelle moyenne de 22 % des familles internationales de brevets relatives à l’intelligence artificielle en médecine entre 2015 et 2024. Le diagnostic domine ce champ, tandis que les entreprises européennes occupent une position particulièrement visible parmi les principaux déposants.",
+      "retrieval_note": "La page d'actualité de l'OEB, publiée le 10 décembre 2026, renvoie directement vers le rapport PDF officiel. Le document PDF, composé de 103 pages, a été ouvert et consulté intégralement, notamment ses conclusions, sa méthodologie, ses statistiques, ses développements sectoriels et sa conclusion. Aucun numéro d'affaire, numéro de décision ou ECLI n'est applicable à ce rapport.",
+      "lead_label": "",
       "paragraphs": [
-        "Le Bureau de Singapour de l’Organisation Mondiale de la Propriété Intellectuelle a participé, le 6 novembre 2026, au séminaire consacré à la propriété intellectuelle organisé à Singapour par NHG Health sous le thème « Got An Idea? Navigating IP in NHG Health ». Réunissant cliniciens, chercheurs et professionnels de l’administration, cette rencontre était dédiée au rôle de la propriété intellectuelle dans la protection des résultats de recherche, l’organisation des collaborations et la commercialisation des innovations de santé.",
-        "Les interventions de NHG Health, d’IPOS International, de CSAsia IP et du Bureau de Singapour de l’OMPI ont porté sur les enjeux de gestion de la propriété intellectuelle dans ce secteur. Esther Loh, conseillère auprès de ce bureau, a présenté l’utilisation stratégique de la propriété intellectuelle au cours du processus d’innovation. L’intervention a notamment abordé l’exploitation de l’information brevets afin d’éclairer les décisions de recherche, ainsi que l’élaboration de stratégies de propriété intellectuelle cohérentes avec les objectifs d’innovation des établissements de santé.",
-        "Les participants ont également été informés de plusieurs outils et initiatives de l’OMPI, dont l’ASEAN IP Register, PATENTSCOPE, le Foundational Intangibles Disclosure Programme et le WIPO-ASEAN Mediation Programme AMP+. Des études de cas relatives à l’innovation en santé à Singapour et dans plusieurs pays de l’ASEAN ont illustré l’intérêt d’une gestion effective de la propriété intellectuelle. Le Bureau de Singapour de l’OMPI indique vouloir poursuivre ses échanges avec les établissements de santé et les communautés de recherche afin de soutenir l’innovation et le transfert de connaissances dans la région."
+        "L’Office européen des brevets analyse environ 126 000 inventions, correspondant à 48 000 familles internationales de brevets, dans le domaine de l’intelligence artificielle appliquée à la médecine. Entre 2015 et 2024, ces familles ont progressé à un rythme annuel moyen de 22 %, très supérieur aux 2 % observés, sur la même période, pour l’ensemble des domaines technologiques ainsi que pour la chirurgie et le diagnostic traditionnels.",
+        "Le diagnostic constitue le principal domaine d’application, avec 57 % des familles internationales de brevets relevant de l’intelligence artificielle en médecine en 2024. Le développement de médicaments se place au deuxième rang, avec 19 %. Pour la période 2020 à 2024, les États-Unis concentrent 36 % de ces familles, devant l’Europe, à hauteur de 23 %. La Chine représente 13 %, le Japon 10 % et la République de Corée 9 %.",
+        "Les entreprises européennes se distinguent dans le classement mondial des déposants, Philips et Siemens occupant les deux premières positions, devant Samsung et Fujifilm. Le rapport souligne également le poids des universités, organismes publics de recherche et hôpitaux, auxquels étaient attribuées 25 % des familles internationales de brevets du secteur entre 2015 et 2024, contre 10 % tous domaines technologiques confondus. L’outil Deep Tech Finder recense par ailleurs 510 instituts de recherche dans 30 pays et 1 253 jeunes entreprises dans 32 pays, la France, l’Allemagne et le Royaume-Uni réunissant les deux tiers des instituts et la moitié des entreprises identifiés."
       ],
-      "highlight_paragraph": "L’actualité souligne l’intérêt, pour les acteurs de la santé, d’intégrer l’information brevets et la gestion des actifs incorporels dès les phases de recherche et de définition des collaborations, afin d’aligner la stratégie de propriété intellectuelle sur les objectifs d’innovation et de valorisation.",
-      "practical_relevance": "Pour les établissements de santé, organismes de recherche et innovateurs, cette initiative met en évidence l’utilité opérationnelle des bases d’information brevets et des dispositifs de l’OMPI pour structurer les décisions de recherche, la protection des résultats et les démarches de valorisation. Elle rappelle également que la propriété intellectuelle constitue un paramètre de gouvernance des collaborations et du transfert de connaissances.",
+      "highlight_paragraph": "L’intensité du brevetage dans l’intelligence artificielle médicale et la part significative des acteurs académiques et hospitaliers confirment l’importance d’une stratégie de protection précoce et d’une vigilance particulière sur les partenariats de recherche et de valorisation.",
+      "practical_relevance": "Les titulaires, établissements de santé, organismes de recherche et jeunes entreprises intervenant dans l’intelligence artificielle médicale disposent d’indicateurs utiles pour situer leurs portefeuilles et leurs partenariats dans un environnement de brevetage en forte croissance. La concentration du diagnostic et du développement de médicaments appelle une attention renforcée à la cartographie des droits dans ces sous-domaines.",
       "illustration_page_url": "",
       "illustration_alt": ""
     },
     {
       "type": "ACTUALITE",
-      "category": "Brevets",
-      "title": "G 1/26 : l’OEB précise sa position sur l’interprétation des revendications et l’ajout de matière",
+      "category": "Brevets et technologies critiques",
+      "title": "L’OEB étend le Data Desk aux technologies critiques",
       "court_reference": "",
-      "source": "Office européen des brevets, « Observations du Président de l’OEB concernant la saisine G 1/26 »",
-      "source_url": "https://www.epo.org/fr/news-events/news/observations-du-president-de-loeb-concernant-la-saisine-g-126",
-      "publication_date": "2026-11-30",
+      "source": "Office européen des brevets, actualité institutionnelle",
+      "source_url": "https://www.epo.org/en/news-events/news/epos-data-desk-widens-coverage-critical-technology-fields",
+      "publication_date": "2026-12-08",
       "discovered_via_juliette_alert": false,
       "juliette_alert_id": "",
       "source_access": "COMPLET",
       "access_warning": "",
-      "source_display_text": "Office européen des brevets, « Observations du Président de l’OEB concernant la saisine G 1/26 », 30 novembre 2026.",
-      "summary": "Dans ses observations soumises à la Grande Chambre dans l’affaire G 1/26, le Président de l’OEB articule l’interprétation des revendications avec le contrôle de l’ajout de matière au titre de l’article 123(2) CBE, dans le prolongement des principes dégagés par G 1/24 et G 1/25.",
-      "retrieval_note": "La page officielle en français a été ouverte et son texte intégral a été consulté. Une version PDF officielle des observations du Président a également été repérée dans la page consacrée à la saisine G 1/26 et ouverte afin de vérifier l’existence du document primaire. Ce PDF porte toutefois la date du 26 novembre 2026 et n’a donc pas été retenu dans la sélection limitée à la période du 30 novembre au 4 décembre 2026 inclus. Aucune décision finale de la Grande Chambre de recours ni aucun ECLI n’ont été identifiés pour la saisine G 1/26 dans les contenus consultés durant cette période.",
-      "lead_label": "Contexte",
+      "source_display_text": "Office européen des brevets, actualité institutionnelle, 8 décembre 2026",
+      "summary": "L’Office européen des brevets étend son Data Desk à dix technologies critiques et à croissance rapide. La plateforme enrichie permet de consulter des données relatives aux dépôts, aux délivrances et aux brevets unitaires, ainsi que cinq nouvelles cartographies des acteurs et domaines émergents.",
+      "retrieval_note": "L’URL directe de l’actualité a été ouverte et son texte intégral a été effectivement consulté. La page de l’OEB expose la date de publication du 8 décembre 2026 ainsi que l’intégralité du contenu éditorial. Les recherches complémentaires n’ont pas fait apparaître de décision, de numéro d’affaire, d’ECLI ni de pièce jointe PDF autonome pertinente. La publication relève de la période comprise entre le 7 et le 10 décembre 2026, dates incluses. ([epo.org](https://www.epo.org/en/news-events/news/epos-data-desk-widens-coverage-critical-technology-fields))",
+      "lead_label": "",
       "paragraphs": [
-        "L’Office européen des brevets a publié les observations écrites de son Président dans le cadre de la saisine G 1/26, relative à l’interprétation des revendications et au contrôle de l’ajout d’éléments au regard de l’article 123(2) de la Convention sur le brevet européen. La saisine interroge notamment l’incidence de la description et des dessins sur l’interprétation d’une revendication d’un brevet délivré, ainsi que la prise en compte de cette interprétation pour apprécier l’existence d’un ajout de matière.",
-        "L’OEB relève que les décisions G 1/24 et G 1/25 ont déjà largement clarifié les principes généraux applicables. L’interprétation des revendications constituerait un processus unique, fondé sur les revendications, la description et les dessins envisagés en combinaison. Toutefois, les indications de la description ou des dessins ne pourraient imposer une limitation ou une extension qui ne trouve aucun fondement dans le texte de la revendication.",
-        "Pour l’examen de l’ajout d’éléments, l’OEB estime que les sens susceptibles de résulter d’une lecture isolée de la revendication n’ont pas à faire l’objet d’une analyse distincte. En revanche, tout sens qui resterait véritablement ouvert après une interprétation correcte devrait avoir été divulgué directement et sans ambiguïté dans la demande telle qu’elle a été déposée."
+        "L’Office européen des brevets annonce l’extension de son Data Desk, interface de données lancée en juin 2026. Cette évolution vise dix domaines technologiques critiques et à développement rapide, répartis entre les technologies numériques, spatiales et de frontière, d’une part, et les technologies de l’énergie et du climat, d’autre part. Sont notamment couverts les technologies quantiques, les semi-conducteurs avancés, l’intelligence artificielle fondamentale, la cybersécurité et l’espace, ainsi que le stockage de l’énergie, l’hydrogène, les réseaux électriques, le solaire photovoltaïque et les pompes à chaleur.",
+        "La plateforme met à disposition des statistiques relatives aux demandes et aux délivrances de brevets auprès des offices de l’IP5, comprenant les offices de la République populaire de Chine, du Japon, de la République de Corée, des États-Unis et l’OEB. Elle intègre également des données provenant des offices nationaux de propriété intellectuelle des États membres de l’OEB. Cinq nouvelles cartographies doivent permettre d’identifier les principaux acteurs et les domaines connaissant une croissance rapide.",
+        "Le Data Desk comprend en outre des tableaux de bord consacrés aux dépôts auprès de l’OEB, aux brevets délivrés, aux brevets unitaires et aux demandes de brevet par habitant dans les principaux pays d’origine. Selon l’OEB, l’interface couvre quinze années de données et trente-cinq domaines technologiques. L’outil constitue ainsi une source institutionnelle de consultation des tendances de dépôt et de délivrance dans les secteurs technologiques retenus par l’Office."
       ],
-      "highlight_paragraph": "L’OEB défend une lecture intégrée des revendications, de la description et des dessins, tout en refusant que ces derniers modifient une revendication sans ancrage textuel. Cette articulation est centrale pour le contrôle de la conformité des modifications à l’article 123(2) CBE.",
-      "practical_relevance": "Dans l’attente de la réponse de la Grande Chambre, ces observations invitent à vérifier les modifications au regard du sens de la revendication déterminé par une lecture combinée des pièces du brevet. Elles soulignent également l’importance de s’assurer que toute signification demeurant ouverte après cette interprétation est directement et sans ambiguïté divulguée dans la demande initiale.",
+      "highlight_paragraph": "Pour les acteurs suivant les technologies critiques, l’extension du Data Desk offre un point d’accès institutionnel à des données comparatives sur les dépôts et délivrances, y compris au sein de l’IP5 et des États membres de l’OEB.",
+      "practical_relevance": "Cette extension peut utilement nourrir les travaux de veille et de cartographie des portefeuilles de brevets dans les domaines couverts. Les tableaux de bord et cartographies permettent notamment d’apprécier, à partir des données mises à disposition par l’OEB, les dynamiques de dépôt, les pays d’origine et les principaux acteurs identifiés.",
       "illustration_page_url": "",
       "illustration_alt": ""
     },
     {
       "type": "ACTUALITE",
-      "category": "Brevets et qualité de délivrance",
-      "title": "Le SACEPO examine les mesures de qualité et les résultats des audits de l’OEB",
+      "category": "Droit d’auteur, droits voisins et intelligence artificielle",
+      "title": "Sénat : débats budgétaires sur les droits voisins, le droit d’auteur et l’intelligence artificielle",
       "court_reference": "",
-      "source": "Office européen des brevets, « Le groupe de travail SACEPO sur la qualité examine les mesures de qualité et les conclusions des SQAP »",
-      "source_url": "https://www.epo.org/fr/news-events/news/le-groupe-de-travail-sacepo-sur-la-qualite-examine-les-mesures-de-qualite-et-les",
-      "publication_date": "2026-12-01",
+      "source": "Sénat",
+      "source_url": "https://www.senat.fr/cra/s20261208/s20261208.pdf",
+      "publication_date": "2026-12-08",
       "discovered_via_juliette_alert": false,
       "juliette_alert_id": "",
       "source_access": "COMPLET",
       "access_warning": "",
-      "source_display_text": "Office européen des brevets, actualité officielle, 1 décembre 2026.",
-      "summary": "Lors de sa dix-septième réunion, le groupe de travail SACEPO sur la qualité a examiné les constats issus des audits de qualité, l’avancement du Plan d’action pour la qualité 2026 et plusieurs évolutions institutionnelles et normatives intéressant la procédure européenne de délivrance.",
-      "retrieval_note": "Le texte intégral de l’actualité officielle, datée du 1er décembre 2026, a été consulté dans le résultat indexé de la page source de l’OEB. Aucune pièce jointe PDF, version linguistique alternative, référence d’affaire, numéro de décision ou ECLI n’est mentionné. La page directe n’a pas pu être ouverte séparément par l’outil de consultation, mais le contenu intégral de l’actualité était accessible et vérifiable dans le résultat source. ([epo.org](https://www.epo.org/fr/news-events/news/le-groupe-de-travail-sacepo-sur-la-qualite-examine-les-mesures-de-qualite-et-les?utm_source=openai))",
+      "source_display_text": "Sénat, compte rendu analytique officiel, 8 décembre 2026",
+      "summary": "Lors de l’examen des crédits consacrés aux médias, au livre et aux industries culturelles, le Sénat a abordé les droits voisins de la presse, la contribution des plateformes numériques et les incidences de l’intelligence artificielle sur la rémunération des créateurs et l’accès à l’information.",
+      "retrieval_note": "La page officielle du compte rendu du 8 décembre 2026 comporte un lien direct vers le PDF officiel. Le PDF, composé de 68 pages, a été ouvert et consulté. Le texte intégral des débats relatifs à la mission « Médias, livre et industries culturelles » a été vérifié, ainsi que les échanges portant sur les droits voisins, le financement des contenus de presse, les effets de l’intelligence artificielle sur les auteurs et créateurs, et l’issue des votes sur les crédits de la mission. Aucun numéro d’affaire, numéro de décision ou ECLI n’est applicable à ce document parlementaire. ([senat.fr](https://www.senat.fr/cra/s20261208/s20261208_mono.html))",
       "lead_label": "Contexte",
       "paragraphs": [
-        "Réuni en ligne le 24 novembre 2026, le groupe de travail sur la qualité du SACEPO a associé des représentants des utilisateurs et de l’Office européen des brevets à l’examen des conclusions des groupes de parties prenantes sur l’assurance de la qualité. Ces travaux s’inscrivent dans le suivi du Plan d’action pour la qualité 2026, ainsi que dans les échanges relatifs au système de validation et au traité de l’Organisation mondiale de la propriété intellectuelle sur les ressources génétiques et les savoirs traditionnels associés.",
-        "Dans le cadre des groupes de parties prenantes sur l’assurance de la qualité, organisés du 19 au 21 octobre 2026, 72 évaluateurs ont examiné plus de 100 dossiers répartis entre 18 groupes d’experts. L’échantillon comprenait notamment des rapports de recherche, des avis écrits, des décisions de délivrance et des procédures d’opposition, dans divers domaines techniques. Les évaluateurs ont identifié plusieurs axes de renforcement : une application plus homogène de l’approche problème-solution, un examen accru des revendications dépendantes, une analyse plus approfondie de l’extension de l’objet et une meilleure structuration des décisions d’opposition.",
-        "L’OEB a également présenté les progrès réalisés au titre de son Plan d’action pour la qualité, notamment s’agissant de la célérité des oppositions et du traitement des observations de tiers. L’Office a exposé l’emploi d’outils d’intelligence artificielle destinés à assister les examinateurs, en réaffirmant une approche responsable et centrée sur l’humain. Enfin, la réunion a abordé l’adhésion de la République de Moldova à la Convention sur le brevet européen et l’évaluation préliminaire de l’obligation de divulgation envisagée au titre du traité de l’OMPI précité."
+        "Dans le cadre de l’examen du projet de loi de finances pour 2027, les débats du Sénat relatifs à la mission « Médias, livre et industries culturelles » ont fait ressortir les préoccupations liées à la transformation économique des secteurs de la presse, du livre, de la musique et de l’audiovisuel. Les échanges ont notamment porté sur la protection du droit d’auteur et sur les conditions de rémunération des auteurs et créateurs dans l’environnement numérique.",
+        "Le compte rendu fait état d’une proposition de loi relative aux droits voisins et rappelle l’enjeu consistant à assurer une contribution des plateformes numériques au financement des contenus de presse qu’elles utilisent. Les débats ont également souligné les effets potentiels des résumés générés par intelligence artificielle sur la fréquentation des sites de presse et, par conséquent, sur les ressources permettant de financer la production d’informations.",
+        "Une proposition de loi visant à instaurer une présomption d’utilisation de contenus culturels par l’intelligence artificielle a également été évoquée. Cette initiative s’inscrit dans les réflexions parlementaires relatives à l’identification des contenus exploités par les systèmes d’intelligence artificielle et à la préservation d’une rémunération effective des titulaires de droits. Les crédits de la mission, modifiés au cours de la discussion, ont été adoptés."
       ],
-      "highlight_paragraph": "Les constats des évaluateurs mettent particulièrement en lumière l’importance, pour les déposants et titulaires, d’une argumentation techniquement et juridiquement structurée sur l’activité inventive, les revendications dépendantes et les modifications apportées au cours de la procédure.",
-      "practical_relevance": "Cette actualité renseigne les utilisateurs du système européen sur les points d’attention identifiés dans les contrôles de qualité de l’OEB. Elle confirme l’intérêt d’anticiper, dans les écritures et lors des modifications des revendications, l’examen de l’approche problème-solution, de l’extension de l’objet et de la cohérence des arguments susceptibles d’être discutés en opposition.",
+      "highlight_paragraph": "Les débats confirment que la rémunération des contenus de presse et des œuvres culturelles utilisés dans l’environnement numérique, y compris par des systèmes d’intelligence artificielle, demeure un axe central des travaux parlementaires.",
+      "practical_relevance": "Les titulaires de droits, éditeurs de presse, plateformes et acteurs développant ou utilisant des outils d’intelligence artificielle devront suivre l’évolution de ces initiatives, susceptibles d’influer sur les mécanismes de valorisation des contenus, la traçabilité de leur utilisation et les conditions de rémunération associées.",
       "illustration_page_url": "",
       "illustration_alt": ""
     },
     {
       "type": "ACTUALITE",
-      "category": "Marques, dessins et modèles, droit d’auteur et numérique",
-      "title": "Lettre d’information de novembre 2026 : marques, dessins et modèles, contrefaçon en ligne et jeux vidéo",
+      "category": "Droits voisins de la presse et numérique",
+      "title": "Droits voisins de la presse : l’Arcom comme juge de paix",
       "court_reference": "",
-      "source": "Dreyfus & Associés, Newsletter IP",
-      "source_url": "https://fr.linkedin.com/pulse/newsletter-november-2026-dreyfus-associes-mauje",
-      "publication_date": "2026-11-30",
-      "discovered_via_juliette_alert": false,
-      "juliette_alert_id": "",
+      "source": "Livres Hebdo",
+      "source_url": "https://www.livreshebdo.fr/article/droits-voisins-de-la-presse-larcom-comme-juge-de-paix",
+      "publication_date": "2026-12-09",
+      "discovered_via_juliette_alert": true,
+      "juliette_alert_id": "juliette-11",
       "source_access": "COMPLET",
       "access_warning": "",
-      "source_display_text": "Dreyfus & Associés, Newsletter IP, 30 novembre 2026",
-      "summary": "La lettre d’information de Dreyfus & Associés réunit des analyses relatives à la comparaison entre vêtements et bijoux, aux dépôts de dessins et modèles de l’Union européenne, au signalement de contrefaçons en ligne sous le DSA et aux licences de jeux vidéo.",
-      "retrieval_note": "La page directe a été ouverte et son contenu intégral a été consulté. Elle est accessible en HTML et ne renvoie pas, pour cette publication, à un document PDF ou à une version intégrale alternative nécessaire à la consultation. La publication est datée du 30 novembre 2026, soit une date comprise entre le 30 novembre et le 4 décembre 2026 inclus.",
+      "source_display_text": "Livres Hebdo, 9 décembre 2026",
+      "summary": "La loi n° 2026-1086 du 26 novembre 2026 attribue à l’Arcom des missions de supervision, de contrôle et d’arbitrage en matière de droits voisins de la presse. Le dispositif prévoit des obligations de transparence, un arbitrage en l’absence d’accord et un recours devant la cour d’appel de Paris.",
+      "retrieval_note": "L’URL directe a été ouverte. Le texte intégral de l’article, publié le 9 décembre 2026, est accessible en HTML, avec son titre, sa date, son auteur et l’ensemble de ses développements. La fonction de téléchargement est réservée aux acquéreurs de l’article, mais cette restriction n’empêche pas la consultation effective du texte intégral affiché sur la page. Aucun élément antérieur au 7 décembre 2026 n’a été retenu pour compléter la sélection.",
       "lead_label": "Contexte",
       "paragraphs": [
-        "La lettre d’information publiée par Dreyfus & Associés rassemble plusieurs éclairages relatifs à la protection et à l’exploitation des actifs de propriété intellectuelle. Elle aborde d’abord la question de la similarité entre les vêtements et les bijoux en droit des marques, sujet déterminant dans l’appréciation du risque de confusion et dans la définition des produits couverts par les droits antérieurs et les demandes d’enregistrement.",
-        "La publication examine également les formats de dépôt des dessins et modèles de l’Union européenne. Elle traite, en outre, des conditions dans lesquelles un signalement de contrefaçon en ligne peut être regardé comme exploitable au titre du Digital Services Act, ainsi que de la détermination des droits qu’un studio de jeux vidéo est susceptible de concéder sous licence. Ces sujets intéressent conjointement la constitution des portefeuilles de droits, leur valorisation contractuelle et les mécanismes de réaction aux atteintes numériques.",
-        "Enfin, une rubrique consacrée aux marques et à la distribution en ligne évoque les revendeurs non agréés et les importations parallèles. La publication ne précise pas les solutions juridiques retenues dans chacune des analyses annoncées."
+        "La loi n° 2026-1086 du 26 novembre 2026 renforce l’encadrement des droits voisins reconnus aux éditeurs et agences de presse face aux services numériques. Selon l’analyse publiée par Livres Hebdo, elle confie à l’Autorité de régulation de la communication audiovisuelle et numérique, l’Arcom, des compétences de supervision, de contrôle et d’arbitrage dans ce domaine.",
+        "Le dispositif rapporté repose notamment sur des obligations de transparence. Il institue également un mécanisme d’arbitrage susceptible d’être mis en œuvre lorsqu’aucun accord n’est conclu entre les parties concernées. L’Arcom est ainsi appelée à intervenir dans le règlement des différends relatifs à la rémunération due au titre de l’exploitation en ligne des publications de presse.",
+        "Les décisions rendues dans ce cadre pourront faire l’objet d’un recours devant la cour d’appel de Paris. Cette voie de recours inscrit l’intervention de l’Arcom dans un cadre juridictionnel identifié, tout en confiant à l’autorité de régulation un rôle central dans le traitement des désaccords entre titulaires de droits voisins et opérateurs numériques."
       ],
-      "highlight_paragraph": "La diversité des thèmes traités souligne l’importance d’une documentation rigoureuse des droits détenus, de leur périmètre de protection et des autorisations consenties, particulièrement lorsque les actifs sont exploités sur des plateformes ou font l’objet de licences.",
-      "practical_relevance": "Les titulaires de portefeuilles de marques, de dessins et modèles ou de contenus numériques peuvent y trouver des points d’attention pour calibrer leurs dépôts, organiser leurs licences et préparer le traitement des atteintes alléguées en ligne. La publication invite également à apprécier avec précision les enjeux liés aux circuits de distribution non agréés et aux importations parallèles.",
+      "highlight_paragraph": "L’intervention arbitrale de l’Arcom en l’absence d’accord, assortie d’un recours devant la cour d’appel de Paris, constitue le point structurant du nouveau dispositif de règlement des différends.",
+      "practical_relevance": "Les éditeurs, agences de presse et services numériques devront intégrer les exigences de transparence et l’existence d’un arbitrage devant l’Arcom dans la conduite de leurs négociations relatives aux droits voisins de la presse.",
       "illustration_page_url": "",
       "illustration_alt": ""
     }
   ],
   "briefs": [],
-  "generated_at": "2026-12-04T09:35:07.661Z",
+  "generated_at": "2026-12-10T11:19:36.558Z",
   "status": "generated",
-  "report_url": "/public/reports/veille-2026-12-05.docx",
-  "docx_url": "/public/reports/veille-2026-12-05.docx"
+  "report_url": "/public/reports/veille-2026-12-11.docx",
+  "docx_url": "/public/reports/veille-2026-12-11.docx"
 }
